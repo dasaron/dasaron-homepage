@@ -22,13 +22,12 @@ dasaron-site/
 
 ## 배포
 
-> **현재 배포 상태 (2026-12-15)**
+> **현재 배포 상태 (2026-12-16)**
 > 이 시안은 GitHub Pages로 실제 게시되어 있습니다.
-> - 주소: https://coldkwang.github.io/dasaron-homepage/
-> - 저장소: https://github.com/coldkwang/dasaron-homepage (Public)
-> - 게시 소스: `gh-pages` 브랜치 / `root` (Pages API 권한이 없어 `main`이 아니라 `gh-pages`로 게시됨)
-> - 내용을 고친 뒤에는 두 브랜치 모두 밀어야 사이트에 반영됩니다.
->   `git push origin main && git push origin main:gh-pages`
+> - 주소: https://dasaron.github.io/dasaron-homepage/
+> - 저장소: https://github.com/dasaron/dasaron-homepage (Public)
+> - 게시 소스: `main` 브랜치 / `root`
+> - 내용을 고친 뒤 `git push origin main` 하면 1~2분 뒤 사이트에 반영됩니다.
 
 ### GitHub Pages
 ```bash
