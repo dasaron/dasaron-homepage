@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<!-- 시안용 검색 차단: 정식 오픈할 때 아래 한 줄을 지우세요 -->
-<meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.dasaron.com/">
+<meta property="og:url" content="https://www.dasaron.com/">
 <title>주식회사 다사론 | 태양광 · 인버터 · EPC · 반도체</title>
 <meta name="description" content="다사론은 태양광 발전 솔루션과 태양광패널, 인버터 유통을 전문으로 하는 선도 기업입니다. 전 세계적으로 인정받는 고품질의 태양광 패널과 효율적인 전력 변환을 지원하는 인버터를 국내외 고객들에게 제공하며, 지속 가능한 에너지 전환을 돕고 있습니다.">
 <meta name="theme-color" content="#08131F">
@@ -1278,6 +1278,7 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
   $$("[data-tab]").forEach(function (a) {
     a.addEventListener("click", function () { openBizTab(a.getAttribute("data-tab")); });
   });
+  openBizTab(new URLSearchParams(location.search).get("tab")); // 옛 Wix 주소 안내 페이지에서 ?tab=energy 로 옴
 
   initTabs($("#rtab-2024").parentNode, "data-rtab");
   initTabs($("#htab-now").parentNode, "data-htab");
