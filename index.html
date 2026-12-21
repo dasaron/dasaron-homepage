@@ -1122,7 +1122,8 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
           <textarea id="f-msg" name="message" placeholder="문의 내용을 입력해 주세요." required></textarea>
           <p class="err">문의 내용을 입력해 주세요.</p>
         </div>
-        <button class="btn solid send" type="submit">문의 내용 정리하기</button>
+        <p class="hint">문의 답변을 위해 이메일 주소와 문의 내용(이름은 선택)을 받으며, 처리 완료 후 정해진 기간이 지나면 파기합니다. 자세한 내용은 <a href="privacy">개인정보처리방침</a>을 확인해 주세요.</p>
+          <button class="btn solid send" type="submit">문의 내용 정리하기</button>
         <div class="out" id="out" hidden>
           <h4>아래 내용으로 메일을 보내실 수 있습니다</h4>
           <pre id="outText"></pre>
@@ -1181,7 +1182,7 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
       <b>회사명</b> 다사론 &nbsp;·&nbsp; <b>주소</b> 경기도 안양시 동안구 벌말로 72-13 DS타워 5층<br>
       <b>TEL</b> +82-31-360-3688 &nbsp; <b>FAX</b> +82-31-360-7688 &nbsp; <b>E-mail</b> dasaron@dasaron.com
     </div>
-    <p class="copy">Copyright ⓒ 2024 DASARON ALL RIGHT RESERVED.</p>
+    <p class="copy"><a href="privacy" style="color:inherit; font-weight:700">개인정보처리방침</a> &nbsp;·&nbsp; Copyright ⓒ 2024 DASARON ALL RIGHT RESERVED.</p>
   </div>
 </footer>
 
@@ -1371,9 +1372,6 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
       var subject = "[홈페이지 문의]" + (nm ? " " + nm : "");
       var body = "이름: " + (nm || "-") + "\n이메일: " + mail + "\n\n" + msg;
       outText.textContent = "받는 사람: dasaron@dasaron.com\n제목: " + subject + "\n\n" + body;
-      try {
-        localStorage.setItem("ds_inquiry", JSON.stringify({ name: nm, email: mail, message: msg, at: new Date().toISOString() }));
-      } catch (err) {}
       out.hidden = false;
       out.scrollIntoView({ behavior: "smooth", block: "nearest" });
     });
