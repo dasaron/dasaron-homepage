@@ -565,3 +565,15 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
 .gallery figure{margin:0; border-radius:14px; overflow:hidden; background:#fff; border:1px solid rgba(8,19,31,.08)}
 .gallery img{display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover}
 .gallery figcaption{padding:10px 12px; font-size:13px; font-weight:600; letter-spacing:-.02em}
+
+/* 자주 묻는 질문 */
+.faq{max-width:860px}
+.faq h2{font-size:20px; letter-spacing:-.03em; margin:40px 0 12px}
+.faq h2:first-child{margin-top:0}
+.qa{border:1px solid var(--line); border-radius:var(--r-s); background:#fff; margin-bottom:8px}
+.qa summary{cursor:pointer; padding:16px 18px; font-weight:650; letter-spacing:-.025em; list-style:none; display:flex; justify-content:space-between; gap:12px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary::after{content:"+"; color:var(--amber); font-weight:700}
+.qa[open] summary::after{content:"−"}
+.qa p{padding:0 18px 16px; margin:0; line-height:1.7}
+.qa a{color:#B45309; text-decoration:underline}

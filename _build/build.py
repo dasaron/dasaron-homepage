@@ -8,7 +8,7 @@ title: 페이지 제목
 description: 검색 설명문
 -->
 """
-import datetime, pathlib, re
+import datetime, html, json, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "_build"
@@ -28,6 +28,12 @@ for f in sorted((SRC / "pages").glob("*.html")):
     hm = re.search(r"<!--HEAD-->(.*?)<!--/HEAD-->\s*", body, re.S)  # 페이지 전용 <head> 내용 (JSON-LD 등)
     if hm:
         head, body = hm.group(1).strip(), body[:hm.start()] + body[hm.end():]
+    qa = re.findall(r'<details class="qa">\s*<summary>(.*?)</summary>(.*?)</details>', body, re.S)
+    if qa:  # 자주 묻는 질문 → 검색엔진용 FAQPage 정보 자동 생성 (본문과 항상 같게)
+        txt = lambda h: html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", h))).strip()
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": txt(q), "acceptedAnswer": {"@type": "Answer", "text": txt(a)}} for q, a in qa]}
+        head += '\n<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>"
     path = meta.get("path", "")
     url = SITE + path
 
