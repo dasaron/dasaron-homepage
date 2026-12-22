@@ -12,7 +12,6 @@ RULES = {  # 태그를 걷어낸 본문 글자에서 찾는다
     "peak": r"최대전력은\s*" + N + r"\s*MW로 예상",
     "reserve": r"최대부하\s+[\d,]+\s*MW\s+공급예비력\s+[\d,]+\s*MW\s+공급예비율\s+" + N + r"\s*%",
     "land": r"SMP\(육지\).*?거래일\s+(\d{4}\.\d\d\.\d\d\S*)\s+최고가\s+" + N + r"\s+최소가\s+" + N + r"\s+평균가\s+" + N,
-    "jeju": r"SMP\(제주\).*?거래일\s+(\d{4}\.\d\d\.\d\d\S*)\s+최고가\s+" + N + r"\s+최소가\s+" + N + r"\s+평균가\s+" + N,
     "rec": r"오늘의 REC - .*?거래일\s+(\d{4}\.\d\d\.\d\d\S*)\s+거래량\s+" + N + r"\s+평균가\s+" + N + r"\s+최고가\s+" + N + r"\s+최저가\s+" + N + r"\s+종가\s+" + N,
 }
 
@@ -27,14 +26,13 @@ for k, p in RULES.items():
     v[k] = m.groups()
 
 e = html.escape
-land, jeju, rec = v["land"], v["jeju"], v["rec"]
+land, rec = v["land"], v["rec"]
 card = lambda label, big, unit, sub: (f'        <div class="pcard"><span class="plabel">{label}</span>'
                                       f'<b>{e(big)}<small>{unit}</small></b><span class="psub">{sub}</span></div>')
 block = "\n".join([
     "<!--POWER-->",
     '      <div class="pcards">',
-    card("SMP 육지 · 평균", land[3], "원/kWh", f"최고 {e(land[1])} · 최저 {e(land[2])} · {e(land[0])}"),
-    card("SMP 제주 · 평균", jeju[3], "원/kWh", f"최고 {e(jeju[1])} · 최저 {e(jeju[2])} · {e(jeju[0])}"),
+    card("SMP 평균 (육지)", land[3], "원/kWh", f"최고 {e(land[1])} · 최저 {e(land[2])} · {e(land[0])}"),
     card("REC 평균가", rec[2], "원/REC", f"거래량 {e(rec[1])} · 종가 {e(rec[5])} · {e(rec[0])}"),
     card("오늘 최대부하 전망", v["peak"][0], "MW", f"공급예비율 {e(v['reserve'][0])}%"),
     "      </div>",
