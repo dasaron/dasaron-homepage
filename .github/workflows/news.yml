@@ -1,4 +1,4 @@
-# 업계 뉴스 자동 갱신: 매일 아침 7시(한국 시간) 언론사 RSS에서 제목·링크만 모아 /news 페이지를 다시 만든다.
+# 업계 뉴스·전력시장 자동 갱신: 매일 아침 7시(한국 시간) 언론사 RSS(제목·링크·사진 주소)와 전력거래소 SMP·REC를 읽어 /news와 홈 메인을 다시 만든다.
 name: 업계 뉴스 갱신
 on:
   schedule:
@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 _build/news.py && python3 _build/build.py
+      - run: python3 _build/news.py; python3 _build/power.py; python3 _build/build.py   # 한쪽이 실패해도 다른 쪽은 반영
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
