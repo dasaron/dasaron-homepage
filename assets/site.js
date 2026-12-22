@@ -88,3 +88,24 @@
 
   onScroll();
 })();
+
+/* 업계 뉴스 '더 보기': 처음 N건만 보이고 누를 때마다 9건씩 더 */
+document.querySelectorAll("ul[data-more]").forEach(function (ul) {
+  var first = +ul.dataset.more, step = 9, items = ul.children;
+  if (items.length <= first) return;
+  for (var i = first; i < items.length; i++) items[i].hidden = true;
+  var btn = document.createElement("button");
+  btn.type = "button"; btn.className = "btn more-btn";
+  var shown = first;
+  function label() { btn.textContent = "더 보기 (" + (items.length - shown) + "건 남음)"; }
+  label();
+  btn.addEventListener("click", function () {
+    var end = Math.min(shown + step, items.length);
+    for (var i = shown; i < end; i++) items[i].hidden = false;
+    items[shown].querySelector("a").focus({ preventScroll: true });
+    shown = end;
+    if (shown >= items.length) btn.remove(); else label();
+  });
+  ul.after(btn);
+});
+
