@@ -1,594 +1,52 @@
 <!doctype html>
-<html lang="ko" data-wide>
+<html lang="ko">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>주식회사 다사론 | 태양광 모듈 · 인버터 공급, 태양광 발전소 EPC</title>
+<meta name="description" content="다사론은 2006년 설립한 경기도 안양의 회사로, 태양광 모듈·인버터 공급, 태양광 발전소 설계·시공·O&M(EPC), PCB·RF 등 IT 부품 유통을 합니다. 2024년 태양광 발전소 21개소(약 6,357kW)를 시공했습니다.">
 <link rel="canonical" href="https://www.dasaron.com/">
-<meta property="og:url" content="https://www.dasaron.com/">
-<title>주식회사 다사론 | 태양광 · 인버터 · EPC · 반도체</title>
-<meta name="description" content="다사론은 태양광 발전 솔루션과 태양광패널, 인버터 유통을 전문으로 하는 선도 기업입니다. 전 세계적으로 인정받는 고품질의 태양광 패널과 효율적인 전력 변환을 지원하는 인버터를 국내외 고객들에게 제공하며, 지속 가능한 에너지 전환을 돕고 있습니다.">
-<meta name="theme-color" content="#08131F">
-<meta property="og:title" content="주식회사 다사론 | 태양광 · 인버터 · EPC · 반도체">
-<meta property="og:description" content="태양광 발전 솔루션과 태양광패널, 인버터 유통을 전문으로 하는 선도 기업. 2006년 설립 이후 IT 부품에서 태양광·인버터·EPC까지.">
 <meta property="og:type" content="website">
-<link rel="preload" as="image" href="assets/hero.webp" fetchpriority="high">
+<meta property="og:site_name" content="주식회사 다사론">
+<meta property="og:title" content="주식회사 다사론 | 태양광 모듈 · 인버터 공급, 태양광 발전소 EPC">
+<meta property="og:description" content="다사론은 2006년 설립한 경기도 안양의 회사로, 태양광 모듈·인버터 공급, 태양광 발전소 설계·시공·O&M(EPC), PCB·RF 등 IT 부품 유통을 합니다. 2024년 태양광 발전소 21개소(약 6,357kW)를 시공했습니다.">
+<meta property="og:url" content="https://www.dasaron.com/">
+<meta property="og:image" content="https://www.dasaron.com/assets/hero.webp">
+<meta name="theme-color" content="#08131F">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2308131F'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%23F59E0B' stroke-width='3.4'/%3E%3C/svg%3E">
-<style>
-/* ── tokens ───────────────────────────────────────────────── */
-:root{
-  --ink:#060F18;
-  --navy:#08131F;
-  --navy-2:#0C1F30;
-  --slate:#17303F;
-  --paper:#FFFFFF;
-  --paper-2:#F4F6F8;
-  --line:#E3E8ED;
-  --line-2:#EEF1F4;
-  --line-d:rgba(255,255,255,.13);
-  --txt:#0C1822;
-  --txt-2:#586A78;
-  --txt-3:#8A9AA6;
-  --txt-d:#C6D3DD;
-  --txt-d2:#8CA0AE;
-  --amber:#F59E0B;
-  --orange:#EA580C;
-  --r:18px;
-  --r-s:12px;
-  --maxw:1200px;
-  --hd:64px;
-  --ease:cubic-bezier(.22,.61,.36,1);
-  color-scheme:light;
-}
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%; scroll-behavior:smooth}
-body{
-  margin:0; background:var(--paper); color:var(--txt);
-  font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",Roboto,"Helvetica Neue",sans-serif;
-  font-size:16px; line-height:1.62; letter-spacing:-.01em;
-  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
-  word-break:keep-all; overflow-wrap:break-word;
-  overflow-x:hidden;
-}
-body.is-locked{overflow:hidden}
-img{max-width:100%; display:block}
-a{color:inherit; text-decoration:none}
-button{font:inherit; color:inherit; background:none; border:0; cursor:pointer}
-h1,h2,h3,h4{margin:0; line-height:1.22; letter-spacing:-.035em; font-weight:800}
-p{margin:0}
-ul,ol{margin:0; padding:0; list-style:none}
-:focus-visible{outline:2px solid var(--amber); outline-offset:3px; border-radius:6px}
-.wrap{width:100%; max-width:var(--maxw); margin-inline:auto; padding-inline:20px}
-.skip{position:absolute; left:-9999px; top:0; z-index:99; background:#fff; color:#000; padding:10px 16px}
-.skip:focus{left:12px; top:12px}
-.mono{font-family:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,"Cascadia Mono",monospace; font-variant-numeric:tabular-nums}
-.eyebrow{
-  display:inline-flex; align-items:center; gap:9px;
-  font-family:"Barlow Condensed","Pretendard",system-ui,sans-serif;
-  font-size:12.5px; font-weight:600; letter-spacing:.17em; text-transform:uppercase;
-  color:var(--orange);
-}
-.eyebrow .ring{width:11px; height:11px; border-radius:50%; border:2.5px solid currentColor; flex:none; position:relative}
-.eyebrow .ring::after{content:""; position:absolute; inset:2.2px; border-radius:50%; background:currentColor}
-.eyebrow.on-dark{color:var(--amber)}
-
-/* ── header ───────────────────────────────────────────────── */
-.hd{
-  position:fixed; inset:0 0 auto; z-index:50;
-  padding-top:env(safe-area-inset-top);
-  transition:background .35s var(--ease), box-shadow .35s var(--ease), border-color .35s;
-  border-bottom:1px solid rgba(255,255,255,.10);
-}
-.hd-in{
-  display:flex; align-items:center; gap:14px;
-  height:var(--hd); max-width:var(--maxw); margin-inline:auto; padding-inline:20px;
-}
-.brand{display:flex; align-items:center; gap:10px; margin-right:auto}
-.brand img{height:21px; width:auto; transition:opacity .2s}
-.brand .lg-dark{display:none}
-.brand .lg-light{display:block}
-.hd.is-solid{background:rgba(255,255,255,.92); -webkit-backdrop-filter:saturate(1.4) blur(14px); backdrop-filter:saturate(1.4) blur(14px); border-color:var(--line); box-shadow:0 1px 0 rgba(8,19,31,.04)}
-.hd.is-solid .brand .lg-dark{display:block}
-.hd.is-solid .brand .lg-light{display:none}
-.hd.is-solid .nav-link{color:var(--txt)}
-.hd.is-solid .burger{color:var(--txt)}
-
-.nav{display:none}
-.nav > ul{display:flex; align-items:center; gap:2px}
-.nav-item{position:relative}
-.nav-link{
-  display:inline-flex; align-items:center; gap:6px;
-  padding:10px 14px; color:#fff; font-size:15px; font-weight:600; letter-spacing:-.02em;
-  border-radius:9px; transition:color .2s, background .2s;
-}
-.nav-link .caret{width:8px; height:8px; border-right:1.6px solid currentColor; border-bottom:1.6px solid currentColor; transform:rotate(45deg) translate(-1px,-1px); opacity:.6; transition:transform .25s var(--ease)}
-.nav-link[data-active="true"]{color:var(--amber)}
-.hd.is-solid .nav-link[data-active="true"]{color:var(--orange); background:#FFF6E8}
-.hd.is-solid .nav-link[data-active="true"]:hover{background:#FFEFD8}
-.nav-item:hover .nav-link, .nav-link:focus-visible{background:rgba(255,255,255,.10)}
-.nav-item:hover .caret{transform:rotate(225deg) translate(-2px,-2px)}
-.drop{
-  position:absolute; top:calc(100% + 6px); left:0; min-width:186px; padding:8px;
-  background:#fff; border:1px solid var(--line); border-radius:14px;
-  box-shadow:0 18px 40px -18px rgba(8,19,31,.35), 0 2px 6px rgba(8,19,31,.06);
-  opacity:0; visibility:hidden; transform:translateY(-6px);
-  transition:opacity .2s var(--ease), transform .2s var(--ease), visibility .2s;
-}
-.nav-item:hover .drop, .nav-item:focus-within .drop{opacity:1; visibility:visible; transform:none}
-.drop a{display:block; padding:9px 12px; border-radius:9px; font-size:14.5px; font-weight:500; color:#22303B}
-.drop a:hover{background:var(--paper-2); color:var(--txt)}
-.hd-cta{
-  display:none; align-items:center; gap:8px; padding:10px 16px; border-radius:11px;
-  background:linear-gradient(135deg,var(--amber),var(--orange)); color:#1B0C00;
-  font-size:14px; font-weight:800; letter-spacing:-.02em; white-space:nowrap;
-  box-shadow:0 8px 22px -12px rgba(234,88,12,.8);
-}
-.hd-cta svg{width:15px; height:15px}
-.burger{width:44px; height:44px; display:grid; place-items:center; border-radius:11px; color:#fff}
-.burger span{display:block; width:20px; height:2px; background:currentColor; border-radius:2px; position:relative; transition:background .2s}
-.burger span::before,.burger span::after{content:""; position:absolute; left:0; width:20px; height:2px; background:currentColor; border-radius:2px; transition:transform .28s var(--ease)}
-.burger span::before{top:-6px}
-.burger span::after{top:6px}
-body.drawer-open .burger span{background:transparent}
-body.drawer-open .burger span::before{transform:translateY(6px) rotate(45deg)}
-body.drawer-open .burger span::after{transform:translateY(-6px) rotate(-45deg)}
-
-/* drawer */
-.drawer{
-  position:fixed; inset:0; z-index:45; background:#fff;
-  padding:calc(var(--hd) + env(safe-area-inset-top) + 18px) 20px calc(28px + env(safe-area-inset-bottom));
-  overflow-y:auto; overscroll-behavior:contain;
-  opacity:0; visibility:hidden; transform:translateY(-8px);
-  transition:opacity .26s var(--ease), transform .26s var(--ease), visibility .26s;
-}
-body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
-.drawer h4{font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--txt-3); margin:22px 0 6px; font-family:"Barlow Condensed","Pretendard",sans-serif; font-weight:600}
-.drawer h4:first-child{margin-top:0}
-.drawer a{display:flex; justify-content:space-between; align-items:center; padding:12px 2px; border-bottom:1px solid var(--line-2); font-size:17px; font-weight:650; letter-spacing:-.02em}
-.drawer a span{font-size:12px; color:var(--txt-3); font-weight:500; letter-spacing:0}
-.drawer .drawer-cta{display:flex; justify-content:center; gap:8px; margin-top:22px; padding:15px; border:0; border-radius:13px; background:linear-gradient(135deg,var(--amber),var(--orange)); color:#1B0C00; font-weight:800; font-size:16px}
-
-/* ── hero ─────────────────────────────────────────────────── */
-.hero{position:relative; isolation:isolate; background:var(--ink); color:#fff; overflow:hidden}
-.hero-bg{position:absolute; inset:0; z-index:-2}
-.hero-bg img{width:100%; height:100%; object-fit:cover; object-position:62% 55%; filter:saturate(1.06) brightness(1.05)}
-.hero-grad{
-  position:absolute; inset:0; z-index:-1;
-  background:
-    radial-gradient(115% 85% at 6% 10%, rgba(6,15,24,.80) 0%, rgba(6,15,24,.28) 48%, transparent 72%),
-    linear-gradient(180deg, rgba(6,15,24,.62) 0%, rgba(6,15,24,.10) 30%, rgba(6,15,24,.56) 74%, var(--ink) 100%);
-}
-.hero-in{padding-top:calc(var(--hd) + env(safe-area-inset-top) + 62px); padding-bottom:34px}
-.hero h1{
-  margin-top:18px; font-size:clamp(30px,9vw,44px); font-weight:800; letter-spacing:-.045em;
-  text-wrap:balance; text-shadow:0 2px 20px rgba(6,15,24,.45);
-}
-.hero h1 em{font-style:normal; color:var(--amber)}
-.hero .lead{
-  max-width:36em; margin-top:18px; color:#D8E2EA; font-size:15px; line-height:1.72; font-weight:400;
-  letter-spacing:-.005em; text-shadow:0 1px 14px rgba(6,15,24,.55);
-}
-.hero-cta{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px}
-.btn{
-  display:inline-flex; align-items:center; justify-content:center; gap:8px;
-  padding:13px 20px; border-radius:12px; font-size:15px; font-weight:700; letter-spacing:-.02em;
-  transition:transform .18s var(--ease), background .2s, border-color .2s, box-shadow .2s;
-}
-.btn:active{transform:scale(.98)}
-.btn.solid{background:linear-gradient(135deg,var(--amber),var(--orange)); color:#1B0C00; box-shadow:0 14px 30px -16px rgba(234,88,12,.9)}
-.btn.solid:hover{box-shadow:0 18px 36px -14px rgba(234,88,12,.95)}
-.btn.ghost{color:#fff; border:1px solid rgba(255,255,255,.34); background:rgba(255,255,255,.06)}
-.btn.ghost:hover{background:rgba(255,255,255,.13)}
-.btn.sm{padding:10px 15px; font-size:13.5px; border-radius:10px}
-.btn.line{color:var(--txt); border:1px solid var(--line); background:#fff}
-.btn.line:hover{border-color:#C9D3DB; background:var(--paper-2)}
-.btn svg{width:16px; height:16px; flex:none}
-.hero-chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:26px}
-.chip{
-  display:inline-flex; align-items:center; gap:7px; padding:8px 13px; border-radius:999px;
-  border:1px solid rgba(255,255,255,.22); background:rgba(255,255,255,.07); color:#fff;
-  font-size:13.5px; font-weight:600; letter-spacing:-.01em; transition:background .2s,border-color .2s;
-}
-.chip:hover{background:rgba(245,158,11,.18); border-color:rgba(245,158,11,.55)}
-.chip i{width:6px; height:6px; border-radius:50%; background:var(--amber); display:block}
-.hero-index{display:none}
-
-/* stats bar */
-.stats{
-  position:relative; z-index:1; margin-top:30px;
-  display:grid; grid-template-columns:repeat(2,1fr);
-  border-top:1px solid var(--line-d);
-}
-.stat{padding:16px 4px 4px; border-bottom:1px solid var(--line-d)}
-.stat:nth-child(odd){border-right:1px solid var(--line-d); padding-right:14px}
-.stat:nth-child(even){padding-left:16px}
-.stat b{display:block; font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:30px; line-height:1.1; font-weight:700; letter-spacing:-.01em; color:#fff}
-.stat b small{font-size:15px; font-weight:600; margin-left:2px; color:var(--amber)}
-.stat span{display:block; margin-top:5px; font-size:12.5px; color:var(--txt-d2); letter-spacing:-.01em}
-
-/* ── section shell ────────────────────────────────────────── */
-.sec{position:relative; padding:64px 0}
-.sec.light{background:var(--paper)}
-.sec.grey{background:var(--paper-2)}
-.sec.dark{background:var(--navy); color:#fff}
-.sec.dark::before{
-  content:""; position:absolute; inset:0; pointer-events:none;
-  background:radial-gradient(80% 60% at 100% 0%, rgba(245,158,11,.10), transparent 60%);
-}
-.sec-head{margin-bottom:34px; position:relative}
-.sec-head h2{margin-top:14px; font-size:clamp(24px,6.4vw,34px); letter-spacing:-.045em}
-.sec-head p{max-width:44em; margin-top:14px; color:var(--txt-2); font-size:15px}
-.sec.dark .sec-head p{color:var(--txt-d)}
-.sec-head .rule{display:none}
-[data-reveal]{opacity:0; transform:translateY(14px); transition:opacity .6s var(--ease), transform .6s var(--ease)}
-[data-reveal].in{opacity:1; transform:none}
-
-/* ── business cards ───────────────────────────────────────── */
-.cards{display:grid; gap:12px; grid-template-columns:1fr}
-.card{
-  display:block; position:relative; background:#fff; border:1px solid var(--line); border-radius:var(--r);
-  padding:22px 20px; overflow:hidden; text-align:left; width:100%;
-  transition:transform .25s var(--ease), border-color .25s, box-shadow .25s;
-}
-.card:hover{transform:translateY(-3px); border-color:#F2C98A; box-shadow:0 20px 40px -26px rgba(8,19,31,.35)}
-.card .no{
-  position:absolute; top:16px; right:18px; font-family:"Barlow Condensed",sans-serif;
-  font-size:13px; letter-spacing:.16em; color:#B9C4CD;
-}
-.card .ico{
-  width:44px; height:44px; border-radius:13px; display:grid; place-items:center;
-  background:linear-gradient(150deg,#FFF4E2,#FFE7C9); color:#B45309; margin-bottom:16px;
-}
-.card .ico svg{width:23px; height:23px}
-.card h3{font-size:19px; letter-spacing:-.035em}
-.card p{margin-top:8px; color:var(--txt-2); font-size:14px; line-height:1.66}
-.card .tags{display:flex; flex-wrap:wrap; gap:6px; margin-top:14px}
-.card .tags span{
-  font-size:11.5px; font-weight:600; color:#3D4E5A; background:var(--paper-2);
-  border:1px solid var(--line-2); padding:3px 8px; border-radius:6px; letter-spacing:-.01em;
-}
-.card .go{display:inline-flex; align-items:center; gap:5px; margin-top:16px; font-size:13px; font-weight:700; color:var(--orange)}
-.card .go svg{width:13px; height:13px}
-
-/* tabs */
-.tabs{display:flex; gap:6px; margin:30px 0 20px; overflow-x:auto; scrollbar-width:none; -webkit-overflow-scrolling:touch; padding-bottom:2px}
-.tabs::-webkit-scrollbar{display:none}
-.tab{
-  flex:none; padding:9px 15px; border-radius:999px; border:1px solid var(--line);
-  background:#fff; color:#43535F; font-size:13.5px; font-weight:700; letter-spacing:-.02em;
-  transition:background .2s, color .2s, border-color .2s;
-}
-.tab[aria-selected="true"]{background:var(--navy); border-color:var(--navy); color:#fff}
-.sec.dark .tab{background:transparent; border-color:var(--line-d); color:var(--txt-d)}
-.sec.dark .tab[aria-selected="true"]{background:var(--amber); border-color:var(--amber); color:#1B0C00}
-.panel[hidden]{display:none}
-
-/* detail blocks */
-.media{position:relative; border-radius:var(--r); overflow:hidden; aspect-ratio:21/7; max-height:250px; margin-bottom:14px; background:var(--navy-2)}
-.media img{width:100%; height:100%; object-fit:cover}
-.media::after{content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(8,19,31,.05), rgba(8,19,31,.55))}
-.media figcaption{position:absolute; left:16px; bottom:13px; z-index:1; color:#fff; font-size:12.5px; letter-spacing:-.01em}
-.detail{background:#fff; border:1px solid var(--line); border-radius:var(--r); padding:22px 20px}
-.detail + .detail{margin-top:10px}
-.detail .dh{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap}
-.detail h3{font-size:17px}
-.detail .dh small{font-family:"Barlow Condensed",sans-serif; font-size:12px; letter-spacing:.18em; color:var(--txt-3)}
-.detail p{margin-top:8px; color:var(--txt-2); font-size:14px; line-height:1.7}
-.pills{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px}
-.pills span{font-size:12px; font-weight:600; padding:4px 9px; border-radius:7px; background:#0C1F30; color:#fff; letter-spacing:.01em}
-.pills.muted span{background:var(--paper-2); color:#3D4E5A; border:1px solid var(--line-2)}
-.partner{margin-top:14px; padding-top:12px; border-top:1px dashed var(--line); font-size:12.5px; color:var(--txt-3); letter-spacing:-.01em}
-.partner b{color:#33434F; font-weight:650}
-.split{display:grid; gap:10px}
-.feature{background:#fff; border:1px solid var(--line); border-radius:var(--r-s); padding:18px}
-.feature h4{font-size:15px; letter-spacing:-.03em}
-.feature p{margin-top:6px; font-size:13.5px; color:var(--txt-2); line-height:1.66}
-.feature .dot{width:26px; height:26px; border-radius:50%; border:2.4px solid var(--amber); margin-bottom:12px; position:relative}
-.feature .dot::after{content:""; position:absolute; inset:2.5px; border-radius:50%; background:var(--amber)}
-
-/* process stepper */
-.steps{counter-reset:s; display:grid; gap:8px; margin-top:16px}
-.step{position:relative; background:#fff; border:1px solid var(--line); border-radius:var(--r-s); padding:16px 16px 16px 54px}
-.step::before{
-  counter-increment:s; content:counter(s,decimal-leading-zero);
-  position:absolute; left:15px; top:15px; width:26px; height:26px; border-radius:50%;
-  display:grid; place-items:center; font-family:"Barlow Condensed",sans-serif; font-size:12.5px; font-weight:700;
-  color:#8A5B10; background:#FFF3DE; border:1px solid #F6DDB0;
-}
-.step h4{font-size:14.5px; letter-spacing:-.02em}
-.step ul{margin-top:6px; display:flex; flex-wrap:wrap; gap:4px 10px}
-.step li{font-size:12.5px; color:var(--txt-2); position:relative; padding-left:9px; line-height:1.6}
-.step li::before{content:""; position:absolute; left:0; top:.66em; width:3px; height:3px; border-radius:50%; background:#C3CFD8}
-
-/* ── track record ─────────────────────────────────────────── */
-.rec-sum{display:flex; flex-wrap:wrap; gap:8px 22px; align-items:baseline; margin-bottom:22px; color:var(--txt-d)}
-.rec-sum b{color:#fff; font-size:15px}
-.rows{border-top:1px solid var(--line-d)}
-.row{
-  display:grid; grid-template-columns:1fr auto; grid-template-areas:"n w" "m w";
-  gap:2px 12px; align-items:center; width:100%;
-  padding:14px 8px 14px 0; border-bottom:1px solid var(--line-d); text-align:left; position:relative;
-  transition:background .18s, padding-left .18s;
-}
-.row::before{content:""; position:absolute; left:0; top:50%; transform:translateY(-50%); width:2px; height:0; background:var(--amber); transition:height .22s var(--ease)}
-.row:hover{background:rgba(255,255,255,.045); padding-left:12px}
-.row:hover::before{height:62%}
-.row .rn{grid-area:n; font-size:15px; font-weight:650; letter-spacing:-.025em; color:#fff}
-.row .rm{grid-area:m; font-size:12px; color:var(--txt-d2); letter-spacing:-.005em; margin-top:2px}
-.row .rw{grid-area:w; justify-self:end; font-family:"JetBrains Mono",ui-monospace,monospace; font-size:14px; font-weight:600; color:var(--amber); white-space:nowrap}
-.row .rw small{font-size:11px; color:var(--txt-d2); font-weight:400; margin-left:3px}
-.yearcard{
-  display:grid; grid-template-columns:auto 1fr; gap:4px 16px; align-items:center; width:100%; text-align:left;
-  padding:16px; border:1px solid var(--line-d); border-radius:14px; background:rgba(255,255,255,.03);
-  transition:border-color .2s, background .2s;
-}
-.yearcard:hover{border-color:rgba(245,158,11,.5); background:rgba(245,158,11,.08)}
-.yearcard.static{cursor:default}
-.yearcard.static:hover{border-color:var(--line-d); background:rgba(255,255,255,.03)}
-.yearcard .y{font-family:"Barlow Condensed",sans-serif; font-size:26px; font-weight:700; color:#fff; letter-spacing:.01em}
-.yearcard .yk{font-family:"JetBrains Mono",ui-monospace,monospace; font-size:13px; color:var(--amber); text-align:right}
-.yearcard .yl{grid-column:1/-1; font-size:12.5px; color:var(--txt-d2); margin-top:2px}
-
-/* modal */
-.modal{position:fixed; inset:0; z-index:80; display:grid; place-items:end center; padding:0}
-.modal[hidden]{display:none}
-.modal-bd{position:absolute; inset:0; background:rgba(4,10,16,.62); -webkit-backdrop-filter:blur(3px); backdrop-filter:blur(3px); opacity:0; transition:opacity .25s}
-.modal-pane{
-  position:relative; width:100%; max-height:86svh; overflow-y:auto; overscroll-behavior:contain;
-  background:#fff; border-radius:22px 22px 0 0; padding:8px 20px calc(26px + env(safe-area-inset-bottom));
-  transform:translateY(16px); opacity:0; transition:transform .3s var(--ease), opacity .25s;
-}
-.modal.open .modal-bd{opacity:1}
-.modal.open .modal-pane{transform:none; opacity:1}
-.modal .grab{width:44px; height:4px; border-radius:4px; background:#D8DEE4; margin:6px auto 14px}
-.modal .close{position:absolute; top:14px; right:12px; width:38px; height:38px; border-radius:50%; display:grid; place-items:center; background:var(--paper-2); color:#46555F}
-.modal h3{font-size:19px; padding-right:44px; letter-spacing:-.035em}
-.modal .mmeta{display:grid; grid-template-columns:auto 1fr; gap:10px 16px; margin-top:20px; font-size:14px}
-.modal .mmeta dt{color:var(--txt-3); font-size:13px}
-.modal .mmeta dd{margin:0; font-weight:600; color:var(--txt)}
-.modal .kwbox{margin-top:18px; padding:16px; border-radius:14px; background:var(--navy); color:#fff; display:flex; align-items:baseline; justify-content:space-between}
-.modal .kwbox b{font-family:"JetBrains Mono",ui-monospace,monospace; font-size:26px; color:var(--amber)}
-.modal .kwbox span{font-size:12px; color:var(--txt-d2)}
-.modal .src{margin-top:16px; font-size:11.5px; color:var(--txt-3); letter-spacing:-.01em}
-
-/* ── about / ceo ──────────────────────────────────────────── */
-.ceo{display:grid; gap:26px}
-.ceo-quote{position:relative; padding-left:18px; border-left:2px solid var(--amber)}
-.ceo-quote strong{display:block; font-size:clamp(21px,5.6vw,27px); font-weight:800; letter-spacing:-.04em; line-height:1.4}
-.ceo-quote span{display:block; margin-top:8px; font-size:14px; color:var(--txt-2)}
-.ceo-body p + p{margin-top:14px}
-.ceo-body p{font-size:14.5px; color:#3C4C58; line-height:1.78}
-.ceo-body h3{font-size:15.5px; margin-top:22px; letter-spacing:-.03em}
-.ceo-body h3:first-child{margin-top:0}
-.sign{margin-top:22px; padding-top:18px; border-top:1px solid var(--line); display:flex; align-items:center; gap:12px}
-.sign .seal{width:40px; height:40px; border-radius:50%; border:1.6px solid #E4B15C; display:grid; place-items:center; color:#B45309; font-family:"Barlow Condensed",sans-serif; font-size:13px; letter-spacing:.06em; flex:none}
-.sign p{font-size:13.5px; color:var(--txt-2)}
-.sign b{display:block; color:var(--txt); font-size:15px; letter-spacing:.02em}
-
-/* history */
-.hist{border-left:1px solid var(--line); margin-left:6px; padding-left:20px}.hist-item{position:relative; padding:0 0 20px}
-.hist-item:last-child{padding-bottom:0}
-.hist-item::before{
-  content:""; position:absolute; left:-26.5px; top:7px; width:11px; height:11px; border-radius:50%;
-  background:#fff; border:2.5px solid var(--amber);
-}
-.hist-item .hd-date{font-family:"Barlow Condensed",sans-serif; font-size:13.5px; font-weight:700; letter-spacing:.08em; color:var(--orange)}
-.hist-item p{font-size:14px; color:#33434F; margin-top:2px; letter-spacing:-.02em}
-.hist-item .tagline{display:block; font-size:12px; color:var(--txt-3); margin-top:2px}
-
-/* ── careers ───────────────────────────────────────────────── */
-.career-wrap{display:grid; gap:12px}
-.career-photo{margin:0; border-radius:var(--r); overflow:hidden; min-height:200px; aspect-ratio:16/9; position:relative; background:var(--navy-2)}
-.career-photo img{width:100%; height:100%; object-fit:cover; opacity:.9}
-.job{
-  display:block; width:100%; text-align:left; padding:24px 22px; border-radius:var(--r);
-  background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.03));
-  border:1px solid var(--line-d); transition:border-color .2s, background .2s;
-}
-.job:hover{border-color:rgba(245,158,11,.55); background:linear-gradient(160deg,rgba(245,158,11,.14),rgba(255,255,255,.03))}
-.job .jt{display:flex; align-items:center; gap:8px; font-size:12px; letter-spacing:.14em; text-transform:uppercase; color:var(--amber); font-family:"Barlow Condensed",sans-serif; font-weight:600}
-.job h3{font-size:22px; margin-top:10px; letter-spacing:-.04em}
-.job p{margin-top:8px; font-size:14px; color:var(--txt-d); line-height:1.7}
-.job .jgo{display:inline-flex; align-items:center; gap:6px; margin-top:16px; font-size:14px; font-weight:700; color:#fff}
-.job .jgo svg{width:15px; height:15px}
-.career-note{margin-top:18px; font-size:12.5px; color:var(--txt-d2)}
-.career-note a{color:#fff; border-bottom:1px solid rgba(255,255,255,.3)}
-
-/* ── support ───────────────────────────────────────────────── */
-.contact{display:grid; gap:10px}
-.ccard{
-  display:flex; align-items:center; gap:14px; padding:16px 16px; background:#fff;
-  border:1px solid var(--line); border-radius:var(--r-s); transition:border-color .2s, box-shadow .2s, transform .2s var(--ease);
-}
-.ccard:hover{border-color:#F2C98A; box-shadow:0 16px 30px -24px rgba(8,19,31,.4); transform:translateY(-2px)}
-.ccard .ci{width:40px; height:40px; border-radius:12px; display:grid; place-items:center; background:var(--paper-2); color:#33434F; flex:none}
-.ccard .ci svg{width:19px; height:19px}
-.ccard.kakao .ci{background:#FEE500; color:#3C1E1E}
-.ccard .cl{flex:1; min-width:0}
-.ccard .cl span{font-size:12px; color:var(--txt-3); letter-spacing:.02em}
-.ccard .cl b{display:block; font-size:14.5px; letter-spacing:-.02em; margin-top:1px; overflow-wrap:anywhere}
-.ccard .arw{color:#B9C4CD}
-
-.form{margin-top:26px; background:#fff; border:1px solid var(--line); border-radius:var(--r); padding:22px 20px}
-.form h3{font-size:17px; letter-spacing:-.03em}
-.form p.hint{margin-top:6px; font-size:13px; color:var(--txt-3)}
-.field{margin-top:16px}
-.field label{display:block; font-size:12.5px; font-weight:650; color:#43535F; letter-spacing:.01em}
-.field label em{font-style:normal; color:var(--orange); margin-left:2px}
-.field input,.field textarea{
-  width:100%; margin-top:6px; padding:12px 13px; font:inherit; font-size:15px; color:var(--txt);
-  background:#FBFCFD; border:1px solid var(--line); border-radius:11px;
-  transition:border-color .2s, background .2s, box-shadow .2s; -webkit-appearance:none; appearance:none;
-}
-.field textarea{min-height:120px; resize:vertical; line-height:1.6}
-.field input:focus,.field textarea:focus{outline:none; border-color:var(--amber); background:#fff; box-shadow:0 0 0 3px rgba(245,158,11,.16)}
-.field .err{display:none; margin-top:6px; font-size:12px; color:#C2410C}
-.field.invalid input,.field.invalid textarea{border-color:#E88C5A; background:#FFF8F4}
-.field.invalid .err{display:block}
-.form .send{margin-top:18px; width:100%}
-.out{margin-top:16px; padding:16px; border-radius:12px; background:var(--paper-2); border:1px solid var(--line-2)}
-.out[hidden]{display:none}
-.out h4{font-size:13px; letter-spacing:-.01em}
-.out pre{margin:8px 0 0; font:inherit; font-size:13px; color:#41525E; white-space:pre-wrap; overflow-wrap:anywhere; -webkit-user-select:text; user-select:text}
-.out .ohint{margin-top:10px; font-size:11.5px; color:var(--txt-3); line-height:1.6}
-.out .row2{display:flex; gap:8px; margin-top:12px; flex-wrap:wrap}
-
-/* location */
-.loc{display:grid; gap:16px; margin-top:10px}
-.loc-map{
-  position:relative; border-radius:var(--r); overflow:hidden; background:var(--navy-2); color:#fff;
-  padding:22px; border:1px solid #123047; min-height:190px; display:flex; flex-direction:column; justify-content:space-between;
-  isolation:isolate;
-}
-.loc-map::before{
-  content:""; position:absolute; inset:0; z-index:-1; opacity:.5;
-  background-image:linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
-  background-size:34px 34px;
-}
-.loc-map .pin{width:34px; height:34px; border-radius:50%; background:linear-gradient(135deg,var(--amber),var(--orange)); display:grid; place-items:center; box-shadow:0 0 0 8px rgba(245,158,11,.16)}
-.loc-map .pin svg{width:17px; height:17px; color:#2A1500}
-.loc-map address{margin-top:18px; font-style:normal; font-size:15px; font-weight:650; letter-spacing:-.02em; line-height:1.55}
-.loc-map .ln{margin-top:4px; font-size:12.5px; color:var(--txt-d2)}
-.loc-info dl{display:grid; grid-template-columns:auto 1fr; gap:9px 14px; font-size:13.5px; margin:0}
-.loc-info dt{color:var(--txt-3); font-size:12.5px; white-space:nowrap}
-.loc-info dd{margin:0; font-weight:600}
-.loc-info a{border-bottom:1px solid var(--line); padding-bottom:1px}
-
-/* ── footer ───────────────────────────────────────────────── */
-.ft{background:var(--ink); color:var(--txt-d2); padding:38px 0 calc(30px + env(safe-area-inset-bottom))}
-.ft img{height:19px; width:auto}
-.ft .ft-top{display:flex; flex-wrap:wrap; gap:18px; align-items:flex-start; justify-content:space-between; padding-bottom:24px; border-bottom:1px solid var(--line-d)}
-.ft .tagline{font-size:12.5px; letter-spacing:.02em; color:var(--txt-d2); margin-top:10px}
-.ft nav{display:flex; flex-wrap:wrap; gap:8px 18px; font-size:13px}
-.ft nav a{color:var(--txt-d)}
-.ft nav a:hover{color:#fff}
-.ft .info{margin-top:22px; font-size:12px; line-height:1.9; letter-spacing:-.01em}
-.ft .info b{color:var(--txt-d); font-weight:600}
-.ft .copy{margin-top:18px; font-size:11px; letter-spacing:.04em; color:#6C7F8C; text-transform:uppercase}
-.ft .copy span{text-transform:none; letter-spacing:-.01em}
-
-/* ── desktop ──────────────────────────────────────────────── */
-@media (min-width:760px){
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .contact{grid-template-columns:repeat(3,1fr)}
-  .split{grid-template-columns:repeat(3,1fr)}
-  .stats{grid-template-columns:repeat(4,1fr)}
-  .stat:nth-child(odd){border-right:1px solid var(--line-d); padding-right:14px}
-  .stat{border-bottom:0; padding:20px 18px 8px; border-right:1px solid var(--line-d)}
-  .stat:last-child{border-right:0}
-  .loc{grid-template-columns:1.25fr 1fr; align-items:center}
-  .steps{grid-template-columns:repeat(2,1fr)}
-  .rows .row{grid-template-columns:1fr 150px 90px; grid-template-areas:"n m w"}
-  .modal{place-items:center}
-  .modal-pane{max-width:560px; border-radius:20px; padding-bottom:26px}
-  .modal .grab{display:none}
-}
-@media (min-width:900px){
-  :root{--hd:76px}
-  .wrap{padding-inline:32px}
-  .nav{display:block}
-  .hd-cta{display:inline-flex}
-  .burger{display:none}
-  .hero-in{padding-top:calc(var(--hd) + 96px); padding-bottom:0}
-  .hero{min-height:min(760px,88svh); display:flex; flex-direction:column; justify-content:flex-end}
-  .hero-bg img{object-position:60% 60%}
-  .hero-grid{display:grid; grid-template-columns:minmax(0,1fr) 300px; gap:56px; align-items:end}
-  .hero h1{font-size:clamp(40px,4.4vw,56px)}
-  .hero .lead{font-size:16px; max-width:34em}
-  .hero-chips{display:none}
-  .hero-index{display:block; border-top:1px solid var(--line-d)}
-  .hero-index a{display:flex; align-items:center; gap:14px; padding:14px 2px; border-bottom:1px solid var(--line-d); color:#fff; transition:padding-left .2s, color .2s}
-  .hero-index a:hover{padding-left:8px; color:var(--amber)}
-  .hero-index .ix{font-family:"Barlow Condensed",sans-serif; font-size:12px; letter-spacing:.14em; color:var(--amber); width:22px}
-  .hero-index .inm{font-size:15.5px; font-weight:650; letter-spacing:-.03em}
-  .hero-index .isub{margin-left:auto; font-size:11.5px; color:rgba(255,255,255,.62)}
-  .stats{margin-top:44px; padding-bottom:22px}
-  .stat b{font-size:34px}
-  .sec{padding:92px 0}
-  .sec-head{display:grid; grid-template-columns:minmax(0,1fr) 380px; gap:40px; align-items:end; margin-bottom:44px}
-  .sec-head .intro{margin-top:14px}
-  .sec-head h2{font-size:clamp(30px,2.9vw,40px)}
-  .sec-head p{margin-top:0; font-size:14.5px; padding-bottom:6px}
-  .sec-head .rule{display:block; grid-column:1/-1; height:1px; background:var(--line); margin-top:36px}
-  .sec.dark .sec-head .rule{background:var(--line-d)}
-  .cards{grid-template-columns:repeat(4,1fr); gap:14px}
-  .card{padding:24px 20px}
-  .tabs{margin:38px 0 24px}
-  .detail{padding:26px 24px}
-  .detail-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
-  .detail-grid .detail + .detail{margin-top:0}
-  .dw{display:grid; grid-template-columns:minmax(0,340px) minmax(0,1fr); gap:44px; align-items:start}
-  .ceo{grid-template-columns:minmax(0,320px) minmax(0,1fr); gap:48px}
-  .ceo-quote{position:sticky; top:110px}
-  .steps{grid-template-columns:repeat(5,1fr); gap:10px}
-  .career-wrap{grid-template-columns:1fr 1fr; gap:24px; align-items:stretch}
-  .career-photo{aspect-ratio:auto; min-height:100%}
-  .hist{display:grid; grid-template-columns:1fr 1fr; gap:0 44px; border-left:0; margin-left:0; padding-left:0}
-  .hist-item{border-left:1px solid var(--line); margin-left:6px; padding-left:20px}
-  .hist-item::before{left:-6.5px}
-  .step{padding:52px 14px 16px}
-  .step::before{left:14px; top:14px}
-  .step h4{font-size:13.5px}
-  .rows .row{grid-template-columns:1fr 200px 100px; grid-template-areas:"n m w"; padding:15px 10px 15px 0}
-  .yeargrid{display:grid; grid-template-columns:repeat(5,1fr); gap:10px}
-  .form{display:grid; grid-template-columns:1fr 1fr; gap:0 18px; padding:26px 24px}
-  .form h3,.form p.hint{grid-column:1/-1}
-  .form .field:nth-of-type(3){grid-column:1/-1}
-  .form .send{grid-column:1/-1; width:auto; justify-self:start; padding-inline:26px}
-  .out{grid-column:1/-1}
-  .ft .ft-top{flex-direction:row; align-items:flex-end}
-  .ft nav{gap:22px}
-}
-@media (min-width:1100px){
-  .hero-grid{grid-template-columns:minmax(0,1fr) 340px; gap:80px}
-  .cards{gap:16px}
-}
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{transition-duration:.001ms !important; animation-duration:.001ms !important}
-  [data-reveal]{opacity:1; transform:none}
-}
-@media print{
-  .hd,.drawer,.modal,.hero-cta{display:none}
-  .sec{padding:24px 0}
-}
-</style>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="preload" as="image" href="/assets/hero.webp" fetchpriority="high">
 </head>
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 
+<!--NAV-->
 <header class="hd" id="hd">
   <div class="hd-in">
-    <a class="brand" href="#top" aria-label="다사론 홈으로">
-      <img class="lg-dark" src="assets/logo-dark.webp" alt="DASARON" width="140" height="27">
-      <img class="lg-light" src="assets/logo-light.webp" alt="DASARON" width="140" height="27">
+    <a class="brand" href="/" aria-label="다사론 홈으로">
+      <img class="lg-dark" src="/assets/logo-dark.webp" alt="DASARON" width="140" height="27">
+      <img class="lg-light" src="/assets/logo-light.webp" alt="DASARON" width="140" height="27">
     </a>
     <nav class="nav" aria-label="주요 메뉴">
       <ul>
         <li class="nav-item">
-          <a class="nav-link" href="#about">기업정보<i class="caret" aria-hidden="true"></i></a>
+          <a class="nav-link" href="/company">회사소개<i class="caret" aria-hidden="true"></i></a>
           <div class="drop">
-            <a href="#greeting">CEO 인사말</a>
-            <a href="#history">연혁</a>
-            <a href="#location">오시는 길</a>
+            <a href="/company">인사말 · 연혁</a>
+            <a href="/contact#location">오시는 길</a>
           </div>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#business">사업영역<i class="caret" aria-hidden="true"></i></a>
+          <a class="nav-link" href="/business/energy">사업영역<i class="caret" aria-hidden="true"></i></a>
           <div class="drop">
-            <a href="#business" data-tab="it">IT사업부</a>
-            <a href="#business" data-tab="energy">에너지사업부</a>
-            <a href="#business" data-tab="epc">EPC사업부</a>
-            <a href="#track">시공실적</a>
+            <a href="/business/energy">에너지사업부 (모듈 · 인버터)</a>
+            <a href="/business/epc">EPC사업부 (발전소 시공)</a>
+            <a href="/business/it">IT사업부 (PCB · RF · 부품)</a>
           </div>
         </li>
-        <li class="nav-item"><a class="nav-link" href="#careers">인재채용</a></li>
-        <li class="nav-item">
-          <a class="nav-link" href="#support">고객지원<i class="caret" aria-hidden="true"></i></a>
-          <div class="drop">
-            <a href="#support">문의 접수</a>
-            <a href="#location">오시는 길</a>
-          </div>
-        </li>
+        <li class="nav-item"><a class="nav-link" href="/projects">시공실적</a></li>
+        <li class="nav-item"><a class="nav-link" href="/careers">인재채용</a></li>
+        <li class="nav-item"><a class="nav-link" href="/contact">고객지원</a></li>
       </ul>
     </nav>
     <a class="hd-cta" href="https://pf.kakao.com/_ixfLKT" target="_blank" rel="noopener">
@@ -600,563 +58,152 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
 </header>
 
 <div class="drawer" id="drawer" aria-hidden="true">
-  <h4>기업정보</h4>
-  <a href="#greeting">CEO 인사말 <span>Greeting</span></a>
-  <a href="#history">연혁 <span>History</span></a>
-  <a href="#location">오시는 길 <span>Location</span></a>
+  <h4>회사소개</h4>
+  <a href="/company">인사말 · 연혁 <span>Company</span></a>
+  <a href="/contact#location">오시는 길 <span>Location</span></a>
   <h4>사업영역</h4>
-  <a href="#business" data-tab="it">IT사업부 <span>PCB · RF</span></a>
-  <a href="#business" data-tab="energy">에너지사업부 <span>태양광 · 인버터</span></a>
-  <a href="#business" data-tab="epc">EPC사업부 <span>발전소 시공</span></a>
-  <a href="#track">시공실적 <span>Track record</span></a>
-  <h4>인재채용</h4>
-  <a href="#careers">채용 공고 <span>Careers</span></a>
-  <h4>고객지원</h4>
-  <a href="#support">문의 접수 <span>Contact</span></a>
+  <a href="/business/energy">에너지사업부 <span>모듈 · 인버터</span></a>
+  <a href="/business/epc">EPC사업부 <span>발전소 시공</span></a>
+  <a href="/business/it">IT사업부 <span>PCB · RF</span></a>
+  <h4>시공실적 · 채용 · 문의</h4>
+  <a href="/projects">시공실적 <span>Projects</span></a>
+  <a href="/careers">인재채용 <span>Careers</span></a>
+  <a href="/contact">고객지원 <span>Contact</span></a>
   <a class="drawer-cta" href="https://pf.kakao.com/_ixfLKT" target="_blank" rel="noopener">카카오톡으로 실시간 상담</a>
 </div>
+<!--/NAV-->
 
 <main id="main">
-  <!-- HERO -->
-  <section class="hero" id="top">
-    <div class="hero-bg"><img src="assets/hero.webp" alt="석양의 태양광 발전 어레이" fetchpriority="high" decoding="async"></div>
+<section class="hero" id="top">
+    <div class="hero-bg"><img src="/assets/hero.webp" alt="석양의 태양광 발전 어레이" fetchpriority="high" decoding="async"></div>
     <div class="hero-grad"></div>
     <div class="wrap">
       <div class="hero-in">
         <div class="hero-grid">
           <div>
-            <p class="eyebrow on-dark"><span class="ring" aria-hidden="true"></span>SINCE 2006 · ENERGY &amp; TECHNOLOGY</p>
-            <h1>세상의 변화에<br>두려워하지 않는 <em>회사</em></h1>
-            <p class="lead">태양광 발전 솔루션과 태양광패널, 인버터 유통을 전문으로 하는 선도 기업입니다. 전 세계적으로 인정받는 고품질의 태양광 패널과 효율적인 전력 변환을 지원하는 인버터를 국내외 고객들에게 제공하며, 지속 가능한 에너지 전환을 돕고 있습니다.</p>
+            <p class="eyebrow on-dark"><span class="ring" aria-hidden="true"></span>SINCE 2006 · 세상의 변화에 두려워하지 않는 회사</p>
+            <h1>태양광 모듈 · 인버터 공급부터<br>발전소 <em>시공</em>까지</h1>
+            <p class="lead">다사론은 2006년 IT 부품 유통으로 시작해 태양광 모듈·인버터 공급, 태양광 발전소 설계·시공·O&amp;M(EPC)까지 사업을 넓혀 온 경기도 안양의 회사입니다.</p>
             <div class="hero-cta">
-              <a class="btn solid" href="#business">사업영역 보기
+              <a class="btn solid" href="/contact">견적 · 시공 문의
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
               </a>
-              <a class="btn ghost" href="#support">문의하기</a>
+              <a class="btn ghost" href="/projects">시공실적 보기</a>
             </div>
             <div class="hero-chips">
-              <a class="chip" href="#business" data-tab="energy"><i aria-hidden="true"></i>태양광</a>
-              <a class="chip" href="#business" data-tab="energy"><i aria-hidden="true"></i>인버터</a>
-              <a class="chip" href="#business" data-tab="epc"><i aria-hidden="true"></i>EPC</a>
-              <a class="chip" href="#business" data-tab="it"><i aria-hidden="true"></i>반도체</a>
+              <a class="chip" href="/business/energy"><i aria-hidden="true"></i>태양광 모듈</a>
+              <a class="chip" href="/business/energy"><i aria-hidden="true"></i>인버터</a>
+              <a class="chip" href="/business/epc"><i aria-hidden="true"></i>EPC</a>
+              <a class="chip" href="/business/it"><i aria-hidden="true"></i>IT 부품</a>
             </div>
           </div>
-          <div class="hero-index" aria-label="핵심 분야 바로가기">
-            <a href="#business" data-tab="energy"><span class="ix">01</span><span class="inm">태양광</span><span class="isub">Module</span></a>
-            <a href="#business" data-tab="energy"><span class="ix">02</span><span class="inm">인버터</span><span class="isub">Inverter</span></a>
-            <a href="#business" data-tab="epc"><span class="ix">03</span><span class="inm">EPC</span><span class="isub">Solar plant</span></a>
-            <a href="#business" data-tab="it"><span class="ix">04</span><span class="inm">반도체 · IT부품</span><span class="isub">Component</span></a>
+          <div class="hero-index" aria-label="사업영역 바로가기">
+            <a href="/business/energy"><span class="ix">01</span><span class="inm">태양광 모듈 · 인버터</span><span class="isub">Energy</span></a>
+            <a href="/business/epc"><span class="ix">02</span><span class="inm">발전소 EPC</span><span class="isub">Solar plant</span></a>
+            <a href="/projects"><span class="ix">03</span><span class="inm">시공실적</span><span class="isub">Projects</span></a>
+            <a href="/business/it"><span class="ix">04</span><span class="inm">PCB · RF · IT 부품</span><span class="isub">Component</span></a>
           </div>
         </div>
         <div class="stats">
           <div class="stat"><b>2006<small>년</small></b><span>IT 부품 사업으로 설립</span></div>
-          <div class="stat"><b>21<small>개소</small></b><span>2024년 EPC 시공실적</span></div>
+          <div class="stat"><b>21<small>개소</small></b><span>2024년 EPC 시공 (약 6,357kW)</span></div>
           <div class="stat"><b>32<small>건</small></b><span>2024년 주택지원사업</span></div>
-          <div class="stat"><b>ISO<small>3종</small></b><span>9001 · 14001 · 45001 인증</span></div>        </div>
+          <div class="stat"><b>ISO<small>3종</small></b><span>9001 · 14001 · 45001 인증</span></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- BUSINESS -->
-  <section class="sec grey" id="business">
+  <section class="sec grey">
     <div class="wrap">
       <div class="sec-head" data-reveal>
         <div>
-          <p class="eyebrow"><span class="ring" aria-hidden="true"></span>01 — BUSINESS</p>
-          <h2>에너지와 반도체,<br>두 축으로 사업을 넓혀왔습니다</h2>
+          <p class="eyebrow"><span class="ring" aria-hidden="true"></span>BUSINESS</p>
+          <h2>세 개 사업부가<br>하나의 공급망으로 이어집니다</h2>
         </div>
-        <p>2006년 IT 부품 유통으로 시작해 태양광 모듈·인버터 공급, 발전소 EPC까지 사업을 확장했습니다. 지금은 네 가지 분야가 하나의 공급망으로 이어집니다.</p>
+        <p>모듈·인버터를 공급하는 에너지사업부, 발전소를 짓는 EPC사업부, 전자부품을 공급하는 IT사업부가 함께 일합니다.</p>
         <div class="rule" aria-hidden="true"></div>
       </div>
-
       <div class="cards">
-        <a class="card" data-reveal href="#business" data-tab="energy">
+        <a class="card" data-reveal href="/business/energy">
           <span class="no">01</span>
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></div>
-          <h3>태양광</h3>
-          <p>세계 출하량 TOP5 모듈만을 중점적으로 판매합니다. 규모와 조건에 상관없이 만족하실 수 있는 단가를 제공합니다.</p>
-          <div class="tags"><span>모듈 공급</span><span>TOP5 브랜드</span></div>
-          <span class="go">대리점 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <h3>태양광 모듈</h3>
+          <p>한화큐셀·현대에너지솔루션 대리점. 발전 규모와 조건에 맞춰 모듈을 공급합니다.</p>
+          <span class="go">에너지사업부 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
-        <a class="card" data-reveal href="#business" data-tab="energy">
+        <a class="card" data-reveal href="/business/energy">
           <span class="no">02</span>
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg></div>
           <h3>인버터</h3>
-          <p>효율적인 전력 변환을 지원하는 인버터를 국내외 고객들에게 제공합니다. 2016년 인버터 사업 자회사 ㈜써니그린을 설립했습니다.</p>
-          <div class="tags"><span>인버터 공급</span><span>㈜써니그린</span></div>
-          <span class="go">자세히 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <p>2016년 인버터 사업 자회사 ㈜써니그린을 설립해 인버터를 공급합니다.</p>
+          <span class="go">에너지사업부 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
-        <a class="card" data-reveal href="#track">
+        <a class="card" data-reveal href="/business/epc">
           <span class="no">03</span>
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M3 20h18M6 20V9l6-5 6 5v11"/><path d="M10 20v-5h4v5"/></svg></div>
-          <h3>EPC</h3>
-          <p>다년간 쌓아온 기술력과 노하우로 태양광 발전소 설계부터 시공, 금융 및 O&amp;M(유지보수)까지 원스톱 솔루션을 제공합니다.</p>
-          <div class="tags"><span>발전소 시공</span><span>O&amp;M</span><span>금융</span></div>
-          <span class="go">시공실적 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <h3>발전소 EPC</h3>
+          <p>부지 검토와 인허가부터 시공, 준공, O&amp;M(유지보수)까지 한 번에 맡습니다.</p>
+          <span class="go">EPC사업부 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
-        <a class="card" data-reveal href="#business" data-tab="it">
+        <a class="card" data-reveal href="/business/it">
           <span class="no">04</span>
           <div class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v2M14 3v2M10 19v2M14 19v2M3 10h2M3 14h2M19 10h2M19 14h2"/></svg></div>
-          <h3>반도체 · IT부품</h3>
-          <p>PCB와 RF 부품, 각종 Component로 고객의 다양한 요구에 대응합니다. 요구 사양에 최적의 솔루션을 제공합니다.</p>
-          <div class="tags"><span>MLB</span><span>HDI</span><span>F-PCB</span><span>RF</span></div>
-          <span class="go">품목 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <h3>PCB · RF · 부품</h3>
+          <p>PCB, RF 부품, 각종 전자부품을 요구 사양에 맞춰 공급합니다.</p>
+          <span class="go">IT사업부 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
         </a>
-      </div>
-
-      <div class="tabs" role="tablist" aria-label="사업부문 상세" id="bizTabs" data-reveal>
-        <button class="tab" role="tab" id="tab-it" aria-controls="panel-it" aria-selected="true" data-tab-btn="it">IT사업부</button>
-        <button class="tab" role="tab" id="tab-energy" aria-controls="panel-energy" aria-selected="false" tabindex="-1" data-tab-btn="energy">에너지사업부</button>
-        <button class="tab" role="tab" id="tab-epc" aria-controls="panel-epc" aria-selected="false" tabindex="-1" data-tab-btn="epc">EPC사업부</button>
-      </div>
-
-      <div class="panel" role="tabpanel" id="panel-it" aria-labelledby="tab-it" tabindex="0">
-        <p class="lead-s" style="margin:0 0 14px; color:var(--txt-2); font-size:14.5px; max-width:46em">전자부품 Solution을 제공하는 IT사업부는 PCB와 RF 부품 및 각종 Component를 통해서 고객의 다양한 요구에 대응 가능하며, 특히 PCB 요구 사양에 최적의 솔루션을 제공합니다.</p>
-        <div class="detail-grid">
-          <div class="detail">
-            <div class="dh"><h3>PCB</h3><small>Line card</small></div>
-            <p>국내외 다수의 PCB Line Card를 보유 중이며, 일반 사양부터 고사양의 제품을 최적의 납기와 경쟁력 있는 가격으로 제공하고 있습니다.</p>
-            <div class="pills"><span>MLB</span><span>HDI</span><span>F-PCB</span></div>
-            <p class="partner"><b>주요 제조사</b> · 아비코테크 · IK · 보민전자</p>
-          </div>
-          <div class="detail">
-            <div class="dh"><h3>RF</h3><small>Wireless</small></div>
-            <p>4G/5G/BT/Wi-Fi/Combo 등 무선 통신용 RF 부품을 고객 제품의 특성에 맞는 검증된 제품으로 설계에서 양산까지 지원하고 있습니다.</p>
-            <div class="pills"><span>Audio SoC</span><span>SAW FILTER</span><span>DUPLEXER</span><span>BT MODULE</span></div>
-            <p class="partner"><b>주요 제조사</b> · 와이솔 · Skyworks · 솔루엠</p>
-          </div>
-          <div class="detail">
-            <div class="dh"><h3>COMPONENT</h3><small>Parts</small></div>
-            <p>PASSIVE 기초 소자부터 최신 트렌드의 핵심부품까지 고품질과 안정적인 공급, 합리적인 가격의 제품군을 제공하고 있습니다.</p>
-            <div class="pills"><span>ANTENNA</span><span>Diplexer</span><span>FILTER</span><span>BATTERY</span><span>LED</span></div>
-            <p class="partner"><b>주요 제조사</b> · 파트론 · 한울테크놀로지 · HONCELL</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="panel-energy" aria-labelledby="tab-energy" tabindex="0" hidden>
-        <p style="margin:0 0 14px; color:var(--txt-2); font-size:14.5px; max-width:46em">국내외 대규모 프로젝트를 다년간 참여한 경험과 기술력으로 고객의 니즈에 부합하는 서비스를 제공합니다.</p>
-        <div class="split">
-          <div class="feature">
-            <div class="dot" aria-hidden="true"></div>
-            <h4>우수한 제품 성능</h4>
-            <p>세계 출하량 TOP5 모듈만을 중점적으로 판매하고 있습니다.</p>
-          </div>
-          <div class="feature">
-            <div class="dot" aria-hidden="true"></div>
-            <h4>모든 제품 대상</h4>
-            <p>모든 제품군에 대해 선급금 외 고객 재무 여건에 맞는 여신 문의가 가능합니다.</p>
-          </div>
-          <div class="feature">
-            <div class="dot" aria-hidden="true"></div>
-            <h4>합리적인 가격</h4>
-            <p>규모와 조건에 상관없이 만족하실 수 있는 단가를 제공합니다.</p>
-          </div>
-        </div>
-        <div class="detail" style="margin-top:10px">
-          <div class="dh"><h3>대리점 · 공급 브랜드</h3><small>Partners</small></div>
-          <div class="pills muted">
-            <span>한화큐셀 (2018.05)</span><span>현대에너지솔루션 (2021.09)</span><span>캐나디안솔라 (2015.08)</span><span>JA솔라 (2015.08)</span><span>JINKO · LONGi (2022.10)</span><span>HONCELL (2020.10)</span>
-          </div>
-          <p class="partner" style="border-top:0; padding-top:12px">모듈 공급부터 인버터 공급까지, 발전 규모에 맞춰 제안합니다.</p>
-        </div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="panel-epc" aria-labelledby="tab-epc" tabindex="0" hidden>
-        <figure class="media" style="margin:0 0 14px">
-          <img src="assets/epc-wide.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          <figcaption>설계 · 인허가 · 시공 · 준공 · O&amp;M</figcaption>
-        </figure>
-        <p style="margin:0 0 14px; color:var(--txt-2); font-size:14.5px; max-width:46em">다년간 쌓아온 기술력과 노하우를 통해 태양광 발전소 설계부터 시공, 금융 및 O&amp;M(유지보수)까지 최상의 원스톱 솔루션을 제공합니다.</p>
-        <div class="steps">
-          <div class="step">
-            <h4>사업준비</h4>
-            <ul><li>설치부지 및 사업발굴</li><li>설치용량 배치검토</li><li>일조량 등 기초정보 검토</li><li>인허가 가능여부 검토</li><li>수익성 및 사업 타당성 검토</li></ul>
-          </div>
-          <div class="step">
-            <h4>인허가</h4>
-            <ul><li>발전사업허가 신청</li><li>사업자등록증 신청</li><li>개발행위허가 신청</li><li>한전 PPA 신청</li><li>공사계획신고 신청</li></ul>
-          </div>
-          <div class="step">
-            <h4>시설물 설치공사</h4>
-            <ul><li>공사 계획 신고</li><li>토목공사</li><li>자재 입고</li><li>구조물 및 시설물 설치</li><li>전기 공사</li><li>부대 시설 공사</li></ul>
-          </div>
-          <div class="step">
-            <h4>준공 · 상업운전</h4>
-            <ul><li>시 운전 및 사용 전 검사</li><li>공사 준공</li><li>한전 PPA 계약</li><li>RPS 설비등록</li><li>상업운전 시작</li></ul>
-          </div>
-          <div class="step">
-            <h4>운영 &amp; 관리</h4>
-            <ul><li>발전소 운영</li><li>O&amp;M(유지보수)</li></ul>
-          </div>
-        </div>
-        <div style="margin-top:18px; display:flex; gap:8px; flex-wrap:wrap">
-          <a class="btn line sm" href="#track">2024년 시공실적 21개소 보기
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </a>
-          <a class="btn line sm" href="#support">시공 문의하기</a>
-        </div>
       </div>
     </div>
   </section>
 
-  <!-- TRACK RECORD -->
-  <section class="sec dark" id="track">
+  <section class="sec dark">
     <div class="wrap">
       <div class="sec-head" data-reveal>
         <div>
-          <p class="eyebrow on-dark"><span class="ring" aria-hidden="true"></span>02 — TRACK RECORD</p>
-          <h2>시공실적</h2>
+          <p class="eyebrow on-dark"><span class="ring" aria-hidden="true"></span>RECENT PROJECTS</p>
+          <h2>최근 시공실적</h2>
         </div>
-        <p>2024년 한 해 21개소의 태양광 발전소를 시공했습니다. 2019년부터 2023년까지는 매년 8~28개소 규모의 프로젝트를 수행했습니다.</p>
+        <p>2024년 한 해 경기·강원·경북·전북에서 태양광 발전소 21개소, 약 6,357kW를 시공했습니다.</p>
         <div class="rule" aria-hidden="true"></div>
       </div>
-
-      <div class="tabs" role="tablist" aria-label="시공실적 구분" data-reveal>
-        <button class="tab" role="tab" id="rtab-2024" aria-controls="rpanel-2024" aria-selected="true" data-rtab="2024">2024~현재</button>
-        <button class="tab" role="tab" id="rtab-2019" aria-controls="rpanel-2019" aria-selected="false" tabindex="-1" data-rtab="2019">2019~2023</button>
-        <button class="tab" role="tab" id="rtab-house" aria-controls="rpanel-house" aria-selected="false" tabindex="-1" data-rtab="house">참여기업 · 주택지원</button>
-      </div>
-
-      <div class="panel" role="tabpanel" id="rpanel-2024" aria-labelledby="rtab-2024" tabindex="0">
-        <div class="rec-sum"><b>2024년 · 21개소</b><span>발전소 21개소 시공 · 최대 999kW</span></div>
-        <div class="rows" id="rows2024">
-          <button class="row" data-name="태양기술개발 APT 3개소" data-date="2024년 10월" data-place="3개소" data-kw="450">
-            <span class="rn">태양기술개발 APT 3개소</span>
-            <span class="rm">2024.10 · 3개소</span>
-            <span class="rw">450<small>kW</small></span>
-          </button>
-          <button class="row" data-name="삼은이앤아이 평사리태양광" data-date="2024년 10월" data-place="경상북도 경산시" data-kw="225">
-            <span class="rn">삼은이앤아이 평사리태양광</span>
-            <span class="rm">2024.10 · 경상북도 경산시</span>
-            <span class="rw">225<small>kW</small></span>
-          </button>
-          <button class="row" data-name="삼은이앤아이 영주 4개소" data-date="2024년 9월" data-place="경상북도 영주시" data-kw="399.28">
-            <span class="rn">삼은이앤아이 영주 4개소</span>
-            <span class="rm">2024.09 · 경상북도 영주시</span>
-            <span class="rw">399.28<small>kW</small></span>
-          </button>
-          <button class="row" data-name="정원산업" data-date="2024년 8월" data-place="경기도 화성시" data-kw="84">
-            <span class="rn">정원산업</span>
-            <span class="rm">2024.08 · 경기도 화성시</span>
-            <span class="rw">84<small>kW</small></span>
-          </button>
-          <button class="row" data-name="골든솔라 본궁 1, 2호" data-date="2024년 7월" data-place="강원도 홍천시" data-kw="199">
-            <span class="rn">골든솔라 본궁 1, 2호</span>
-            <span class="rm">2024.07 · 강원도 홍천시</span>
-            <span class="rw">199<small>kW</small></span>
-          </button>
-          <button class="row" data-name="정도1 태양광발전소" data-date="2024년 6월" data-place="경기도 화성시" data-kw="29.4">
-            <span class="rn">정도1 태양광발전소</span>
-            <span class="rm">2024.06 · 경기도 화성시</span>
-            <span class="rw">29.4<small>kW</small></span>
-          </button>
-          <button class="row" data-name="골든솔라 산천1호, 2호" data-date="2024년 6월" data-place="강원도 춘천시" data-kw="196.56">
-            <span class="rn">골든솔라 산천1호, 2호</span>
-            <span class="rm">2024.06 · 강원도 춘천시</span>
-            <span class="rw">196.56<small>kW</small></span>
-          </button>
-          <button class="row" data-name="안녕 1호, 2호" data-date="2024년 6월" data-place="경기도 화성시" data-kw="133">
-            <span class="rn">안녕 1호, 2호</span>
-            <span class="rm">2024.06 · 경기도 화성시</span>
-            <span class="rw">133<small>kW</small></span>
-          </button>
-          <button class="row" data-name="알퐁소4호" data-date="2024년 5월" data-place="전라북도 김제시" data-kw="27.8">
-            <span class="rn">알퐁소4호</span>
-            <span class="rm">2024.05 · 전라북도 김제시</span>
-            <span class="rw">27.8<small>kW</small></span>
-          </button>
-          <button class="row" data-name="골든솔라 성은, 세은, 태훈 3개소" data-date="2024년 4월" data-place="강원도 철원군" data-kw="300">
-            <span class="rn">골든솔라 성은, 세은, 태훈 3개소</span>
-            <span class="rm">2024.04 · 강원도 철원군</span>
-            <span class="rw">300<small>kW</small></span>
-          </button>
-          <button class="row" data-name="대정테크윈 공장" data-date="2024년 4월" data-place="경기도 화성시" data-kw="174">
-            <span class="rn">대정테크윈 공장</span>
-            <span class="rm">2024.04 · 경기도 화성시</span>
-            <span class="rw">174<small>kW</small></span>
-          </button>
-          <button class="row" data-name="늘봄 태양광발전소" data-date="2024년 4월" data-place="경기도 평택시" data-kw="428">
-            <span class="rn">늘봄 태양광발전소</span>
-            <span class="rm">2024.04 · 경기도 평택시</span>
-            <span class="rw">428<small>kW</small></span>
-          </button>
-          <button class="row" data-name="다모아, 솔안산업" data-date="2024년 3월" data-place="전남 남원시" data-kw="999">
-            <span class="rn">다모아, 솔안산업</span>
-            <span class="rm">2024.03 · 전남 남원시</span>
-            <span class="rw">999<small>kW</small></span>
-          </button>
-          <button class="row" data-name="셰플러코리아" data-date="2024년 3월" data-place="경기도 안산시" data-kw="399.51">
-            <span class="rn">셰플러코리아</span>
-            <span class="rm">2024.03 · 경기도 안산시</span>
-            <span class="rw">399.51<small>kW</small></span>
-          </button>
-          <button class="row" data-name="한국폴리아세탈 3차" data-date="2024년 3월" data-place="강원도 원주시" data-kw="290.36">
-            <span class="rn">한국폴리아세탈 3차</span>
-            <span class="rm">2024.03 · 강원도 원주시</span>
-            <span class="rw">290.36<small>kW</small></span>
-          </button>
-          <button class="row" data-name="전기공사" data-date="2024년 3월" data-place="경기도 포천시" data-kw="939.96">
-            <span class="rn">전기공사</span>
-            <span class="rm">2024.03 · 경기도 포천시</span>
-            <span class="rw">939.96<small>kW</small></span>
-          </button>
-          <button class="row" data-name="골든솔라 대윤 태양광발전소" data-date="2024년 3월" data-place="경기도 김포시" data-kw="85.68">
-            <span class="rn">골든솔라 대윤 태양광발전소</span>
-            <span class="rm">2024.03 · 경기도 김포시</span>
-            <span class="rw">85.68<small>kW</small></span>
-          </button>
-          <button class="row" data-name="마음1호 태양광발전소" data-date="2024년 3월" data-place="경상북도 봉화군" data-kw="85.68">
-            <span class="rn">마음1호 태양광발전소</span>
-            <span class="rm">2024.03 · 경상북도 봉화군</span>
-            <span class="rw">85.68<small>kW</small></span>
-          </button>
-          <button class="row" data-name="디에스봉화 1호" data-date="2024년 3월" data-place="경상북도 봉화군" data-kw="474.72">
-            <span class="rn">디에스봉화 1호</span>
-            <span class="rm">2024.03 · 경상북도 봉화군</span>
-            <span class="rw">474.72<small>kW</small></span>
-          </button>
-          <button class="row" data-name="경림, 휘 태양광발전소" data-date="2024년 2월" data-place="경기도 파주시" data-kw="147.5">
-            <span class="rn">경림, 휘 태양광발전소</span>
-            <span class="rm">2024.02 · 경기도 파주시</span>
-            <span class="rw">147.5<small>kW</small></span>
-          </button>
-          <button class="row" data-name="골든솔라 순환, 민경, 효경 태양광발전소" data-date="2024년 1월" data-place="강원도 철원군" data-kw="289">
-            <span class="rn">골든솔라 순환, 민경, 효경</span>
-            <span class="rm">2024.01 · 강원도 철원군</span>
-            <span class="rw">289<small>kW</small></span>
-          </button>
-        </div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="rpanel-2019" aria-labelledby="rtab-2019" tabindex="0" hidden>
-        <div class="rec-sum"><b>2019 ~ 2023</b><span>연도별 시공 집계 (사이트 공개 자료)</span></div>
-        <div class="yeargrid">
-          <button class="yearcard" data-name="월탄1호 외 27개소" data-date="2023년" data-place="전남 남원시 · 대표 월탄1호 999kW" data-kw="6,411">
-            <span class="y">2023</span><span class="yk">6,411kW</span><span class="yl">월탄1호 외 27개소 · 전남 남원시</span>
-          </button>
-          <button class="yearcard" data-name="산정 외 11개소" data-date="2022년" data-place="전북 김제시 · 대표 산정 250kW" data-kw="1,891">
-            <span class="y">2022</span><span class="yk">1,891kW</span><span class="yl">산정 외 11개소 · 전북 김제시</span>
-          </button>
-          <button class="yearcard" data-name="부거 외 10개소" data-date="2021년" data-place="전북 김제시 · 대표 부거 400kW" data-kw="1,402">
-            <span class="y">2021</span><span class="yk">1,402kW</span><span class="yl">부거 외 10개소 · 전북 김제시</span>
-          </button>
-          <button class="yearcard" data-name="엔제이알 외 11개소" data-date="2020년" data-place="전남 나주시 · 대표 엔제이알 846kW" data-kw="2,242">
-            <span class="y">2020</span><span class="yk">2,242kW</span><span class="yl">엔제이알 외 11개소 · 전남 나주시</span>
-          </button>
-          <button class="yearcard" data-name="청맥 외 7개소" data-date="2019년" data-place="전북 김제시 · 대표 청맥 399kW" data-kw="1,605">
-            <span class="y">2019</span><span class="yk">1,605kW</span><span class="yl">청맥 외 7개소 · 전북 김제시</span>
-          </button>
-        </div>
-      </div>
-
-      <div class="panel" role="tabpanel" id="rpanel-house" aria-labelledby="rtab-house" tabindex="0" hidden>
-        <div class="rec-sum"><b>참여기업 · 주택지원사업</b><span>에너지관리공단 참여기업으로 참여한 주택지원사업 실적</span></div>
-        <div class="yeargrid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
-          <div class="yearcard static">
-            <span class="y">2024</span><span class="yk">32건</span><span class="yl">주택지원사업</span>
-          </div>
-          <div class="yearcard static">
-            <span class="y">2023</span><span class="yk">42건</span><span class="yl">주택지원사업</span>
-          </div>
-        </div>
-        <p style="margin-top:16px; font-size:13px; color:var(--txt-d2)">2023년 3월 에너지관리공단 참여기업으로 선정되었습니다.</p>
-      </div>
+      <ul class="rows" data-reveal>
+        <li class="row"><span class="rn">아파트 3개소 태양광</span><span class="rm">2024.10</span><span class="rw">450<small>kW</small></span></li>
+        <li class="row"><span class="rn">경상북도 경산시 태양광 발전소</span><span class="rm">2024.10</span><span class="rw">225<small>kW</small></span></li>
+        <li class="row"><span class="rn">경상북도 영주시 태양광 발전소 4개소</span><span class="rm">2024.09</span><span class="rw">399.28<small>kW</small></span></li>
+        <li class="row"><span class="rn">경기도 화성시 태양광 발전소</span><span class="rm">2024.08</span><span class="rw">84<small>kW</small></span></li>
+        <li class="row"><span class="rn">강원도 홍천군 태양광 발전소 2개소</span><span class="rm">2024.07</span><span class="rw">199<small>kW</small></span></li>
+      </ul>
+      <a class="more" href="/projects">전체 시공실적 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="sec light" id="about">
+  <section class="sec light">
     <div class="wrap">
-      <div class="sec-head" data-reveal id="greeting">
-        <div>
-          <p class="eyebrow"><span class="ring" aria-hidden="true"></span>03 — ABOUT</p>
-          <h2>열정과 혁신</h2>
-        </div>
-        <p>2006년 설립 이후 끊임없이 “변화와 혁신”으로 고객과 임직원의 믿음 속에 성장해 온 회사입니다.</p>
-        <div class="rule" aria-hidden="true"></div>
-      </div>
-
-      <div class="ceo">
-        <div class="ceo-quote" data-reveal>
+      <div class="ceo" data-reveal>
+        <div class="ceo-quote">
           <strong>“세상의 변화에<br>두려워하지 않는 회사”</strong>
-          <span>믿음과 의리로 지난 15년간을 성장해 온 다사론은 앞으로도 신뢰를 최고의 가치로 생각하고 성장할 수 있도록 노력하겠습니다.</span>
+          <span>IT 부품에서 태양광 모듈, 인버터, 발전소 시공까지. 2006년부터 변화에 맞춰 사업을 넓혀 왔습니다.</span>
         </div>
-        <div class="ceo-body" data-reveal>
-          <h3>미래를 고객과 같이 하는 다사론 임직원</h3>
-          <p>2006년 설립 당시 아주 작은 소기업으로 시작하였지만, 지금은 중소기업으로 성장하여 지역과 사회에 공헌을 할 수 있는 회사가 되어가고 있습니다. IT시장의 RF부품사업부터 시작하여, 신재생에너지 태양광시장에 진출하여 태양광 모듈공급에서 인버터 공급까지, 더 나아가 발전소 시공면허를 취득하여 여러 발전소를 건설하는 기업으로 성장하게 되었습니다.</p>
-          <p>2018년부터는 온라인 사업에 진출하여 DELL PC를 소비자에 공급하고, 소형가전 제품과 이미용기 등을 판매하는 회사로 변화를 꾀하기도 했습니다. 또 다른 변화를 꾀하기 위해 끊임없이 고민하고 실천해 나아가는 회사가 되겠습니다.</p>
-          <p>다사론을 사랑해주시는 고객 여러분! 처음 먹었던 초심을 잃지 않고 고객중심, 고객우선, 고객소통을 통한 고객감동의 회사로 성장 발전시켜 나아갈 것을 약속드립니다. 늘 자만하지 않고 계속해서 내일을 창조하려는 열정과 고객가치혁신을 위해 지속적으로 변화에 대응하도록 하겠습니다.</p>
-          <p>㈜다사론 홈페이지를 찾아주신 고객 여러분의 관심에 감사를 드리며, 항상 건강하고 행복하시기를 기원합니다. 감사합니다.</p>
-          <div class="sign">
-            <div class="seal" aria-hidden="true">DS</div>
-            <p><b>강신석</b>주식회사 다사론 대표이사</p>
-          </div>
-        </div>
-      </div>
-
-      <div id="history" style="margin-top:56px" data-reveal>
-        <div class="sec-head" style="margin-bottom:22px">
-          <div>
-            <p class="eyebrow"><span class="ring" aria-hidden="true"></span>HISTORY</p>
-            <h2 style="font-size:clamp(22px,5.4vw,28px)">연혁</h2>
-          </div>
-          <p>RF 부품 유통에서 태양광·인버터·EPC로. 2006년부터 이어진 기록입니다.</p>
-        </div>
-        <div class="tabs" role="tablist" aria-label="연혁 구분">
-          <button class="tab" role="tab" id="htab-now" aria-controls="hpanel-now" aria-selected="true" data-htab="now">2018 ~ 현재</button>
-          <button class="tab" role="tab" id="htab-old" aria-controls="hpanel-old" aria-selected="false" tabindex="-1" data-htab="old">2006 ~ 2017</button>
-        </div>
-        <div class="panel" role="tabpanel" id="hpanel-now" aria-labelledby="htab-now" tabindex="0">
-          <ol class="hist">
-            <li class="hist-item"><span class="hd-date">2023.12</span><p>ISO45001 인증 취득</p></li>
-            <li class="hist-item"><span class="hd-date">2023.10</span><p>여성친화기업 선정</p></li>
-            <li class="hist-item"><span class="hd-date">2023.03</span><p>에너지관리공단 참여기업 선정</p></li>
-            <li class="hist-item"><span class="hd-date">2022.10</span><p>태양광 모듈 공급 (JINKO, LONGi)</p></li>
-            <li class="hist-item"><span class="hd-date">2022.07</span><p>미국 스카이웍스 대리점 계약</p><span class="tagline">Skyworks Solutions, Inc</span></li>
-            <li class="hist-item"><span class="hd-date">2021.09</span><p>현대에너지솔루션 대리점 계약</p></li>
-            <li class="hist-item"><span class="hd-date">2021.01</span><p>사옥 준공 (DS타워)</p></li>
-            <li class="hist-item"><span class="hd-date">2020.10</span><p>중국 혼셀 배터리 대리점 계약</p><span class="tagline">HONCELL Energy Co., Ltd</span></li>
-            <li class="hist-item"><span class="hd-date">2019.09</span><p>ISO14001 / ISO9001 인증 취득</p></li>
-            <li class="hist-item"><span class="hd-date">2019.03</span><p>기업부설연구소 설립</p><span class="tagline">신재생에너지 태양광모듈, 인버터 제조</span></li>
-            <li class="hist-item"><span class="hd-date">2018.10</span><p>전기공사업 취득</p></li>
-            <li class="hist-item"><span class="hd-date">2018.05</span><p>한화큐셀 대리점 계약</p></li>
-            <li class="hist-item"><span class="hd-date">2018.04</span><p>신재생 에너지 EPC사업 시작 (태양광 부분)</p></li>
-            <li class="hist-item"><span class="hd-date">2018.01</span><p>DELL 대리점 계약</p></li>
-          </ol>
-        </div>
-        <div class="panel" role="tabpanel" id="hpanel-old" aria-labelledby="htab-old" tabindex="0" hidden>
-          <ol class="hist">
-            <li class="hist-item"><span class="hd-date">2017.12</span><p>CAS 에이전시 업무협약</p></li>
-            <li class="hist-item"><span class="hd-date">2017.10</span><p>온라인 디바이스 부분 사업 시작</p></li>
-            <li class="hist-item"><span class="hd-date">2016.10</span><p>㈜써니그린 자회사 설립</p><span class="tagline">태양광 인버터 사업</span></li>
-            <li class="hist-item"><span class="hd-date">2015.08</span><p>캐나디안솔라(캐나다), JA솔라(중국) 대리점 계약</p></li>
-            <li class="hist-item"><span class="hd-date">2015.05</span><p>신재생 에너지 태양광 부분 사업 시작</p></li>
-            <li class="hist-item"><span class="hd-date">2011.01</span><p>중국 심천 영업 사무소 개소</p></li>
-            <li class="hist-item"><span class="hd-date">2010.06</span><p>홍콩 법인 설립</p></li>
-            <li class="hist-item"><span class="hd-date">2008.05</span><p>인지모바일 솔루션, 와이솔 대리점 계약</p></li>
-            <li class="hist-item"><span class="hd-date">2006.08</span><p>삼성전기, 파트론 대리점 계약</p></li>
-            <li class="hist-item"><span class="hd-date">2006.03</span><p>IT 부분 사업 시작</p></li>
-            <li class="hist-item"><span class="hd-date">2006.03</span><p>DASARON 설립</p></li>
-          </ol>
+        <div class="ceo-body">
+          <h3>회사 개요</h3>
+          <p>주식회사 다사론은 2006년 3월 삼성전기·파트론 등 IT 부품 유통으로 시작했습니다. 2015년 태양광 사업에 진출해 모듈 대리점 계약을 맺었고, 2016년 인버터 자회사 ㈜써니그린을 세웠습니다. 2018년 전기공사업을 취득해 태양광 발전소 EPC를 시작했습니다.</p>
+          <p>ISO9001·14001(2019), ISO45001(2023) 인증을 받았고, 2023년 에너지관리공단 주택지원사업 참여기업으로 선정되었습니다.</p>
+          <a class="more" href="/company">인사말 · 연혁 보기 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CAREERS -->
-  <section class="sec dark" id="careers">
+  <section class="cta-band">
     <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <div>
-          <p class="eyebrow on-dark"><span class="ring" aria-hidden="true"></span>04 — CAREERS</p>
-          <h2>인재채용</h2>
-        </div>
-        <p>“변화와 혁신”으로 고객과 임직원의 믿음 속에 성장해 온 회사입니다. 어제보다 더 나은 오늘, 오늘보다 더 행복한 내일을 위해 멈추지 않고 성장하고자 합니다.</p>
-        <div class="rule" aria-hidden="true"></div>
+      <div>
+        <h2>태양광 모듈 견적, 발전소 시공 상담</h2>
+        <p>전화 031-360-3688 · 카카오톡 채널에서 바로 상담할 수 있습니다.</p>
       </div>
-      <div data-reveal>
-        <div class="career-wrap">
-          <div class="job">
-            <span class="jt">Open position · 1</span>
-            <h3>시공관리 전문가</h3>
-            <p>태양광 발전소 시공 현장의 관리 업무를 함께할 전문가를 찾습니다. 상세 직무와 처우는 아래 연락처로 문의해 주세요.</p>
-            <a class="jgo" href="mailto:dasaron@dasaron.com?subject=%5B%EC%A7%80%EC%9B%90%5D%20%EC%8B%9C%EA%B3%B5%EA%B4%80%EB%A6%AC%20%EC%A0%84%EB%AC%B8%EA%B0%80">
-              이메일로 지원하기
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-            </a>
-          </div>
-          <figure class="career-photo">
-            <img src="assets/tech-wide.webp" alt="" aria-hidden="true" loading="lazy" decoding="async">
-          </figure>
-        </div>
-        <p class="career-note">채용 문의 <a href="mailto:dasaron@dasaron.com">dasaron@dasaron.com</a> · <a href="tel:+82313603688">+82-31-360-3688</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- SUPPORT -->
-  <section class="sec grey" id="support">
-    <div class="wrap">
-      <div class="sec-head" data-reveal>
-        <div>
-          <p class="eyebrow"><span class="ring" aria-hidden="true"></span>05 — CONTACT</p>
-          <h2>고객지원</h2>
-        </div>
-        <p>태양광 모듈·인버터 공급, 발전소 시공, 부품 공급 문의를 아래 채널로 받습니다. 카카오톡 채널에서는 실시간으로 상담할 수 있습니다.</p>
-        <div class="rule" aria-hidden="true"></div>
-      </div>
-
-      <div class="contact" data-reveal>
-        <a class="ccard" href="tel:+82313603688">
-          <span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 5.5 5.5l1.5-2 4 1.5v3a2.5 2.5 0 0 1-2.7 2.5C10.4 18.4 5.6 13.6 4 6.7A2.5 2.5 0 0 1 6.5 3z"/></svg></span>
-          <span class="cl"><span>전화</span><b>+82-31-360-3688</b></span>
-          <span class="arw" aria-hidden="true">›</span>
-        </a>
-        <a class="ccard" href="mailto:dasaron@dasaron.com">
-          <span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
-          <span class="cl"><span>이메일</span><b>dasaron@dasaron.com</b></span>
-          <span class="arw" aria-hidden="true">›</span>
-        </a>
-        <a class="ccard kakao" href="https://pf.kakao.com/_ixfLKT" target="_blank" rel="noopener">
-          <span class="ci" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3C6.9 3 2.8 6.2 2.8 10.2c0 2.5 1.5 4.7 3.8 6.1l-.9 3.3c-.1.4.3.7.6.5l3.8-2.3c.6.1 1.2.2 1.9.2 5.1 0 9.2-3.2 9.2-7.2S17.1 3 12 3z"/></svg></span>
-          <span class="cl"><span>카카오톡 채널</span><b>실시간 상담</b></span>
-          <span class="arw" aria-hidden="true">›</span>
-        </a>
-      </div>
-
-      <form class="form" id="inq" novalidate data-reveal>
-        <h3>문의 접수 양식</h3>
-        <p class="hint">보내실 내용을 적으면 메일로 바로 보낼 수 있게 정리해 드립니다.</p>
-        <div class="field">
-          <label for="f-name">이름</label>
-          <input id="f-name" name="name" type="text" placeholder="성함" autocomplete="name">
-        </div>
-        <div class="field">
-          <label for="f-mail">이메일<em aria-hidden="true">*</em></label>
-          <input id="f-mail" name="email" type="email" placeholder="회신 받으실 메일 주소" autocomplete="email" inputmode="email" required>
-          <p class="err">회신 받으실 이메일 주소를 확인해 주세요.</p>
-        </div>
-        <div class="field">
-          <label for="f-msg">메시지<em aria-hidden="true">*</em></label>
-          <textarea id="f-msg" name="message" placeholder="문의 내용을 입력해 주세요." required></textarea>
-          <p class="err">문의 내용을 입력해 주세요.</p>
-        </div>
-        <p class="hint">문의 답변을 위해 이메일 주소와 문의 내용(이름은 선택)을 받으며, 처리 완료 후 정해진 기간이 지나면 파기합니다. 자세한 내용은 <a href="privacy">개인정보처리방침</a>을 확인해 주세요.</p>
-          <button class="btn solid send" type="submit">문의 내용 정리하기</button>
-        <div class="out" id="out" hidden>
-          <h4>아래 내용으로 메일을 보내실 수 있습니다</h4>
-          <pre id="outText"></pre>
-          <p class="ohint">보낼 주소는 dasaron@dasaron.com 입니다. 위 내용은 길게 눌러 복사할 수 있습니다.</p>
-          <div class="row2">
-            <a class="btn solid sm" id="mailgo" href="mailto:dasaron@dasaron.com">메일 보내기</a>
-            <a class="btn line sm" href="https://pf.kakao.com/_ixfLKT" target="_blank" rel="noopener">카카오톡 상담</a>
-          </div>
-        </div>
-      </form>
-
-      <div id="location" style="margin-top:56px" data-reveal>
-        <p class="eyebrow"><span class="ring" aria-hidden="true"></span>LOCATION</p>
-        <h2 style="font-size:clamp(22px,5.4vw,28px); margin-top:12px">오시는 길</h2>
-        <div class="loc">
-          <div class="loc-map">
-            <div class="pin" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></div>
-            <div>
-              <address>경기도 안양시 동안구<br>벌말로 72-13 DS타워 5층</address>
-              <p class="ln">주식회사 다사론</p>
-            </div>
-            <a class="btn ghost sm" style="margin-top:16px; align-self:flex-start" href="https://map.kakao.com/?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%96%91%EC%8B%9C%20%EB%8F%99%EC%95%88%EA%B5%AC%20%EB%B2%8C%EB%A7%90%EB%A1%9C%2072-13" target="_blank" rel="noopener">지도에서 열기</a>
-          </div>
-          <div class="loc-info">
-            <dl>
-              <dt>주소</dt><dd>경기도 안양시 동안구 벌말로 72-13 DS타워 5층</dd>
-              <dt>전화</dt><dd><a href="tel:+82313603688">+82-31-360-3688</a></dd>
-              <dt>팩스</dt><dd>+82-31-360-7688</dd>
-              <dt>이메일</dt><dd><a href="mailto:dasaron@dasaron.com">dasaron@dasaron.com</a></dd>
-              <dt>카카오</dt><dd><a href="https://pf.kakao.com/_ixfLKT" target="_blank" rel="noopener">카카오톡 채널</a></dd>
-            </dl>
-          </div>
-        </div>
+      <div class="btns">
+        <a class="btn solid" href="tel:+82313603688">전화 상담</a>
+        <a class="btn ghost" href="https://pf.kakao.com/_ixfLKT" target="_blank" rel="noopener">카카오톡 상담</a>
       </div>
     </div>
   </section>
@@ -1166,220 +213,26 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
   <div class="wrap">
     <div class="ft-top">
       <div>
-        <img src="assets/logo-light.webp" alt="DASARON" width="140" height="27">
-        <p class="tagline">태양광 · 인버터 · EPC · 반도체</p>
+        <img src="/assets/logo-light.webp" alt="DASARON" width="140" height="27">
+        <p class="tagline">태양광 모듈 · 인버터 · 발전소 EPC · IT 부품</p>
       </div>
       <nav aria-label="하단 메뉴">
-        <a href="#about">기업정보</a>
-        <a href="#business">사업영역</a>
-        <a href="#track">시공실적</a>
-        <a href="#careers">인재채용</a>
-        <a href="#support">고객지원</a>
-        <a href="https://pf.kakao.com/_ixfLKT" target="_blank" rel="noopener">카카오톡 채널</a>
+        <a href="/company">회사소개</a>
+        <a href="/business/energy">에너지사업부</a>
+        <a href="/business/epc">EPC사업부</a>
+        <a href="/business/it">IT사업부</a>
+        <a href="/projects">시공실적</a>
+        <a href="/careers">인재채용</a>
+        <a href="/contact">고객지원</a>
       </nav>
     </div>
     <div class="info">
-      <b>회사명</b> 다사론 &nbsp;·&nbsp; <b>주소</b> 경기도 안양시 동안구 벌말로 72-13 DS타워 5층<br>
-      <b>TEL</b> +82-31-360-3688 &nbsp; <b>FAX</b> +82-31-360-7688 &nbsp; <b>E-mail</b> dasaron@dasaron.com
+      <b>회사명</b> 주식회사 다사론 &nbsp;·&nbsp; <b>주소</b> 경기도 안양시 동안구 벌말로 72-13 DS타워 5층<br>
+      <b>TEL</b> 031-360-3688 &nbsp; <b>FAX</b> 031-360-7688 &nbsp; <b>E-mail</b> dasaron@dasaron.com
     </div>
-    <p class="copy"><a href="privacy" style="color:inherit; font-weight:700">개인정보처리방침</a> &nbsp;·&nbsp; Copyright ⓒ 2024 DASARON ALL RIGHT RESERVED.</p>
+    <p class="copy"><a href="/privacy" style="color:inherit; font-weight:700">개인정보처리방침</a> &nbsp;·&nbsp; Copyright ⓒ DASARON ALL RIGHT RESERVED.</p>
   </div>
 </footer>
-
-<!-- modal -->
-<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
-  <div class="modal-bd" data-close></div>
-  <div class="modal-pane" role="document">
-    <div class="grab" aria-hidden="true"></div>
-    <button class="close" type="button" data-close aria-label="닫기">
-      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-    </button>
-    <h3 id="mTitle">시공실적</h3>
-    <dl class="mmeta">
-      <dt>구분</dt><dd id="mDate">—</dd>
-      <dt>지역</dt><dd id="mPlace">—</dd>
-    </dl>
-    <div class="kwbox"><span>설비용량</span><b id="mKw">—</b></div>
-    <p class="src">출처 · 다사론 EPC사업부 공개 시공실적</p>
-  </div>
-</div>
-
-<script>
-(function () {
-  "use strict";
-  var $ = function (s, r) { return (r || document).querySelector(s); };
-  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-
-  /* ---------- header state ---------- */
-  var hd = $("#hd");
-  var onScroll = function () {
-    if (window.scrollY > 24) hd.classList.add("is-solid");
-    else hd.classList.remove("is-solid");
-    spy();
-  };
-  window.addEventListener("scroll", onScroll, { passive: true });
-
-  /* ---------- drawer ---------- */
-  var burger = $("#burger"), drawer = $("#drawer");
-  function setDrawer(open) {
-    document.body.classList.toggle("drawer-open", open);
-    document.body.classList.toggle("is-locked", open);
-    burger.setAttribute("aria-expanded", open ? "true" : "false");
-    burger.setAttribute("aria-label", open ? "메뉴 닫기" : "메뉴 열기");
-    drawer.setAttribute("aria-hidden", open ? "false" : "true");
-    if (open) hd.classList.add("is-solid");
-    else onScroll();
-  }
-  burger.addEventListener("click", function () {
-    setDrawer(!document.body.classList.contains("drawer-open"));
-  });
-  $$("#drawer a").forEach(function (a) {
-    a.addEventListener("click", function () { setDrawer(false); });
-  });
-
-  /* ---------- tabs ---------- */
-  function initTabs(listEl, attr) {
-    if (!listEl) return null;
-    var btns = $$("[role=tab]", listEl);
-    var panels = btns.map(function (b) { return document.getElementById(b.getAttribute("aria-controls")); });
-    function select(i) {
-      btns.forEach(function (b, j) {
-        var on = i === j;
-        b.setAttribute("aria-selected", on ? "true" : "false");
-        b.tabIndex = on ? 0 : -1;
-        if (panels[j]) panels[j].hidden = !on;
-      });
-    }
-    btns.forEach(function (b, i) {
-      b.addEventListener("click", function () { select(i); });
-      b.addEventListener("keydown", function (e) {
-        var next = null;
-        if (e.key === "ArrowRight" || e.key === "ArrowDown") next = (i + 1) % btns.length;
-        if (e.key === "ArrowLeft" || e.key === "ArrowUp") next = (i - 1 + btns.length) % btns.length;
-        if (e.key === "Home") next = 0;
-        if (e.key === "End") next = btns.length - 1;
-        if (next !== null) { e.preventDefault(); btns[next].focus(); select(next); }
-      });
-    });
-    return {
-      select: select,
-      indexOf: function (v) {
-        for (var k = 0; k < btns.length; k++) if (btns[k].getAttribute(attr) === v) return k;
-        return -1;
-      }
-    };
-  }
-
-  var bizTabs = initTabs($("#bizTabs"), "data-tab-btn");
-  function openBizTab(key) {
-    if (!key || !bizTabs) return;
-    var i = bizTabs.indexOf(key);
-    if (i >= 0) bizTabs.select(i);
-  }
-  $$("[data-tab]").forEach(function (a) {
-    a.addEventListener("click", function () { openBizTab(a.getAttribute("data-tab")); });
-  });
-  openBizTab(new URLSearchParams(location.search).get("tab")); // 옛 Wix 주소 안내 페이지에서 ?tab=energy 로 옴
-
-  initTabs($("#rtab-2024").parentNode, "data-rtab");
-  initTabs($("#htab-now").parentNode, "data-htab");
-
-  /* ---------- modal ---------- */
-  var modal = $("#modal"), mTitle = $("#mTitle"), mDate = $("#mDate"), mPlace = $("#mPlace"), mKw = $("#mKw");
-  var lastFocus = null;
-  function openModal(el) {
-    lastFocus = document.activeElement;
-    mTitle.textContent = el.getAttribute("data-name") || "시공실적";
-    mDate.textContent = el.getAttribute("data-date") || "—";
-    mPlace.textContent = el.getAttribute("data-place") || "—";
-    var kw = el.getAttribute("data-kw") || "";
-    mKw.textContent = kw ? (/[a-z]/i.test(kw) ? kw : kw + " kW") : "—";
-    modal.hidden = false;
-    document.body.classList.add("is-locked");
-    requestAnimationFrame(function () { modal.classList.add("open"); });
-    var c = $(".close", modal); if (c) c.focus();
-  }
-  function closeModal() {
-    modal.classList.remove("open");
-    document.body.classList.remove("is-locked");
-    setTimeout(function () { modal.hidden = true; }, 240);
-    if (lastFocus && lastFocus.focus) lastFocus.focus();
-  }
-  $$(".row, .yearcard").forEach(function (el) {
-    if (!el.hasAttribute("data-name")) return;
-    el.addEventListener("click", function () { openModal(el); });
-  });
-  $$("[data-close]", modal).forEach(function (b) { b.addEventListener("click", closeModal); });
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") {
-      if (!modal.hidden) closeModal();
-      if (document.body.classList.contains("drawer-open")) setDrawer(false);
-    }
-    if (e.key === "Tab" && !modal.hidden) {
-      var f = $$("a[href], button:not([disabled])", modal).filter(function (x) { return x.offsetParent !== null; });
-      if (!f.length) return;
-      var first = f[0], last = f[f.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
-    }
-  });
-
-  /* ---------- scrollspy ---------- */
-  var links = $$(".nav-link");
-  var targets = links.map(function (a) { return document.querySelector(a.getAttribute("href")); });
-  function spy() {
-    var y = window.scrollY + 140, active = -1;
-    targets.forEach(function (t, i) {
-      if (t && t.offsetTop <= y) active = i;
-    });
-    links.forEach(function (a, i) {
-      if (i === active) a.setAttribute("data-active", "true");
-      else a.removeAttribute("data-active");
-    });
-  }
-
-  /* ---------- reveal ---------- */
-  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    $$("[data-reveal]").forEach(function (el) { io.observe(el); });
-  } else {
-    $$("[data-reveal]").forEach(function (el) { el.classList.add("in"); });
-  }
-
-  /* ---------- inquiry form ---------- */
-  var form = $("#inq");
-  if (form) {
-    var nameEl = $("#f-name"), mailEl = $("#f-mail"), msgEl = $("#f-msg");
-    var out = $("#out"), outText = $("#outText");
-    function setInvalid(el, bad) {
-      var f = el.closest(".field");
-      if (f) f.classList.toggle("invalid", !!bad);
-      el.setAttribute("aria-invalid", bad ? "true" : "false");
-    }
-    [mailEl, msgEl].forEach(function (el) {
-      el.addEventListener("input", function () { setInvalid(el, false); });
-    });
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      var mail = mailEl.value.trim(), msg = msgEl.value.trim(), nm = nameEl.value.trim();
-      var mailOk = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail);
-      setInvalid(mailEl, !mailOk);
-      setInvalid(msgEl, msg.length < 2);
-      if (!mailOk) { mailEl.focus(); return; }
-      if (msg.length < 2) { msgEl.focus(); return; }
-      var subject = "[홈페이지 문의]" + (nm ? " " + nm : "");
-      var body = "이름: " + (nm || "-") + "\n이메일: " + mail + "\n\n" + msg;
-      outText.textContent = "받는 사람: dasaron@dasaron.com\n제목: " + subject + "\n\n" + body;
-      out.hidden = false;
-      out.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    });
-  }
-
-  onScroll();
-  window.addEventListener("resize", spy);
-})();
-</script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
