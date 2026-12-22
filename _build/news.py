@@ -1,9 +1,10 @@
 """업계 뉴스 갱신: 언론사 공개 RSS에서 태양광·IT 관련 기사의 제목·날짜·언론사·링크만 모아
 _build/pages/news.html 의 <!--FEED--> ~ <!--/FEED--> 구간을 다시 쓴다.
-기사 본문과 사진은 가져오지 않는다(저작권). 실행: python _build/news.py  (그다음 build.py)
+기사 본문은 가져오지 않는다. 사진은 저장하지 않고 언론사 서버의 대표 사진(og:image)을 불러오기만 한다. 실행: python _build/news.py  (그다음 build.py)
 매일 GitHub Actions(.github/workflows/news.yml)가 자동 실행한다.
 """
 import email.utils, html, pathlib, re, sys, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from xml.etree import ElementTree as ET
 
@@ -68,22 +69,41 @@ if ok == 0:
     sys.exit("RSS를 하나도 못 읽음 — 기존 목록 유지")
 
 
-def rows(items):
+OG = re.compile(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\'](https://[^"\']+)', re.I)
+
+
+def thumb(link):  # 기사 대표 사진 주소(없거나 실패하면 빈 값 → 화면에서 대체 그림)
+    try:
+        m = OG.search(fetch(link)[:200000].decode("utf-8", "ignore"))
+        return html.unescape(m.group(1)) if m else ""
+    except Exception:
+        return ""
+
+
+LABEL = {"solar": "태양광", "it": "IT · 부품"}
+
+
+def cards(cat, items):
     items = sorted(items, reverse=True)[:PER]
     if not items:
-        return '          <li class="row"><span class="rn">최근 기사가 없습니다.</span></li>'
-    return "\n".join(
-        f'          <li class="row"><a class="rn" href="{html.escape(l)}" target="_blank" rel="noopener nofollow">{html.escape(t)}</a>'
-        f'<span class="rm">{d:%Y.%m.%d} · {html.escape(n)}</span></li>'
-        for d, n, t, l in items)
+        return '          <li class="ncard"><div class="nbody"><h3>최근 기사가 없습니다.</h3></div></li>'
+    with ThreadPoolExecutor(8) as ex:
+        imgs = list(ex.map(thumb, [l for *_, l in items]))
+    out = []
+    for k, ((d, n, t, l), im) in enumerate(zip(items, imgs)):
+        img = (f'<img src="{html.escape(im)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if im else "")
+        out.append(f'          <li class="ncard{" lead" if k == 0 else ""}"><a href="{html.escape(l)}" target="_blank" rel="noopener nofollow">'
+                   f'<div class="nimg {cat}" data-label="{LABEL[cat]}">{img}</div>'
+                   f'<div class="nbody"><span class="nsrc">{html.escape(n)}</span><h3>{html.escape(t)}</h3><time>{d:%Y.%m.%d}</time></div></a></li>')
+    return "\n".join(out)
 
 
 feed = (f'<!--FEED-->\n'
         f'      <div class="panel" role="tabpanel" id="npanel-solar" aria-labelledby="ntab-solar" tabindex="0">\n'
-        f'        <ul class="rows news">\n{rows(picked["solar"])}\n        </ul>\n      </div>\n'
+        f'        <ul class="ncards">\n{cards("solar", picked["solar"])}\n        </ul>\n      </div>\n'
         f'      <div class="panel" role="tabpanel" id="npanel-it" aria-labelledby="ntab-it" tabindex="0" hidden>\n'
-        f'        <ul class="rows news">\n{rows(picked["it"])}\n        </ul>\n      </div>\n'
-        f'      <p class="news-note">{datetime.now():%Y.%m.%d} 기준 · 기사 제목과 링크만 소개하며, 기사 저작권은 각 언론사에 있습니다.</p>\n'
+        f'        <ul class="ncards">\n{cards("it", picked["it"])}\n        </ul>\n      </div>\n'
+        f'      <p class="news-note">{datetime.now():%Y.%m.%d} 기준 · 제목을 누르면 언론사 원문으로 이동합니다. 기사와 사진의 저작권은 각 언론사와 원저작자에게 있습니다.</p>\n'
         f'      <!--/FEED-->')
 text = PAGE.read_text(encoding="utf-8")
 text = re.sub(r"<!--FEED-->.*?<!--/FEED-->", lambda _: feed, text, flags=re.S)
