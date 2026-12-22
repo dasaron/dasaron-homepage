@@ -320,7 +320,7 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
 .yearcard.static{cursor:default}
 .yearcard.static:hover{border-color:var(--line-d); background:rgba(255,255,255,.03)}
 .yearcard .y{font-family:"Barlow Condensed",sans-serif; font-size:26px; font-weight:700; color:#fff; letter-spacing:.01em}
-.yearcard .yk{font-family:"JetBrains Mono",ui-monospace,monospace; font-size:13px; color:var(--amber); text-align:right}
+.yearcard .yk{grid-column:1/-1; font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:17px; font-weight:600; color:var(--amber); white-space:nowrap}
 .yearcard .yl{grid-column:1/-1; font-size:12.5px; color:var(--txt-d2); margin-top:2px}
 
 /* modal */
@@ -622,3 +622,7 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
 .pcard b small{font-size:14px; font-weight:600; margin-left:4px; color:#B45309}
 .psub{display:block; font-size:12.5px; color:var(--txt-3)}
 .news-note a{color:inherit; text-decoration:underline}
+
+/* EPC 연도별 실적 8칸: 모바일 2열, PC 4열 */
+.yeargrid.y8{display:grid; grid-template-columns:repeat(2,1fr); gap:10px}
+@media (min-width:900px){ .yeargrid.y8{grid-template-columns:repeat(4,1fr)} }
