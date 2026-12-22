@@ -264,7 +264,7 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
 .partner b{color:#33434F; font-weight:650}
 .split{display:grid; gap:10px}
 .feature{background:#fff; border:1px solid var(--line); border-radius:var(--r-s); padding:18px}
-.feature h4{font-size:15px; letter-spacing:-.03em}
+.feature h3,.feature h4{font-size:15px; letter-spacing:-.03em}
 .feature p{margin-top:6px; font-size:13.5px; color:var(--txt-2); line-height:1.66}
 .feature .dot{width:26px; height:26px; border-radius:50%; border:2.4px solid var(--amber); margin-bottom:12px; position:relative}
 .feature .dot::after{content:""; position:absolute; inset:2.5px; border-radius:50%; background:var(--amber)}
