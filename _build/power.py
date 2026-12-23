@@ -26,6 +26,8 @@ for k, p in RULES.items():
     v[k] = m.groups()
 
 e = html.escape
+page = PAGE.read_text(encoding="utf-8")
+fx = re.search(r"<!--FX-->.*?<!--/FX-->", page, flags=re.S)  # 환율 카드(fx.py)는 그대로 옮긴다
 land, rec = v["land"], v["rec"]
 card = lambda label, big, unit, sub: (f'        <div class="pcard"><span class="plabel">{label}</span>'
                                       f'<b>{e(big)}<small>{unit}</small></b><span class="psub">{sub}</span></div>')
@@ -35,10 +37,10 @@ block = "\n".join([
     card("SMP 평균 (육지)", land[3], "원/kWh", f"최고 {e(land[1])} · 최저 {e(land[2])} · {e(land[0])}"),
     card("REC 평균가", rec[2], "원/REC", f"거래량 {e(rec[1])} · 종가 {e(rec[5])} · {e(rec[0])}"),
     card("오늘 최대부하 전망", v["peak"][0], "MW", f"공급예비율 {e(v['reserve'][0])}%"),
+    "        " + (fx.group(0) if fx else "<!--FX--><!--/FX-->"),
     "      </div>",
-    f'      <p class="news-note">출처: <a href="{URL}" target="_blank" rel="noopener">한국전력거래소</a> · {datetime.now():%Y.%m.%d} 아침 기준 · '
+    f'      <p class="news-note">출처: <a href="{URL}" target="_blank" rel="noopener">한국전력거래소</a>(전력), 한국은행(환율) · {datetime.now():%Y.%m.%d} 아침 기준 · '
     "REC 현물시장은 화 · 목요일 개장이라 최근 거래일 값을 보여 줍니다.</p>",
     "      <!--/POWER-->"])
-page = PAGE.read_text(encoding="utf-8")
 PAGE.write_text(re.sub(r"<!--POWER-->.*?<!--/POWER-->", lambda _: block, page, flags=re.S), encoding="utf-8", newline="\n")
 print("power", {k: x[-1] if k != "rec" else x[2] for k, x in v.items()})
