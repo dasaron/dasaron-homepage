@@ -626,3 +626,5 @@ body.drawer-open .drawer{opacity:1; visibility:visible; transform:none}
 /* EPC 연도별 실적 8칸: 모바일 2열, PC 4열 */
 .yeargrid.y8{display:grid; grid-template-columns:repeat(2,1fr); gap:10px}
 @media (min-width:900px){ .yeargrid.y8{grid-template-columns:repeat(4,1fr)} }
+@media (min-width:600px){.split.s4{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.split.s4{grid-template-columns:repeat(4,1fr)}}
