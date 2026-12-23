@@ -1,4 +1,11 @@
 {
+"https://www.electimes.com/news/articleView.html?idxno=376575": {
+"cat": "solar",
+"d": "2026-12-23T17:11:12",
+"n": "전기신문",
+"t": "한수원, 성주 주민태양광 착공…발전 수익 30년간 공유",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376575_590913_1050_v150.jpg"
+},
 "https://www.energydaily.co.kr/news/articleView.html?idxno=206482": {
 "cat": "solar",
 "d": "2026-12-23T16:10:34",
@@ -271,6 +278,13 @@
 "n": "솔라투데이",
 "t": "KETI, 폐태양광 모듈 자원순환 기술 개발… 소재 99.8% 회수 성공",
 "img": "https://cdn.solartodaymag.com/news/photo/202612/21299_32540_1796361954.jpg"
+},
+"https://www.etnews.com/20261220000088": {
+"cat": "it",
+"d": "2026-12-24T04:00:00",
+"n": "전자신문",
+"t": "한국나노기술원, 국산 '8인치 에피소재' GaN 전력반도체로 제작·검증",
+"img": "https://img.etnews.com/news/article/2026/12/20/news-p.v1.20261220.3b86b504e2bb474188d0ce7256320e35_P1.png"
 },
 "https://www.etnews.com/20261223000288": {
 "cat": "it",
