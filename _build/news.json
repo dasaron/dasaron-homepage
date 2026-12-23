@@ -1,4 +1,32 @@
 {
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206482": {
+"cat": "solar",
+"d": "2026-12-23T16:10:34",
+"n": "에너지데일리",
+"t": "[분석] 지열발전, 태양광·풍력 확대 열쇠…발전비용 유지하며 전력 공급 2배로",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206482_206018_944.jpg"
+},
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206473": {
+"cat": "solar",
+"d": "2026-12-23T15:18:40",
+"n": "에너지데일리",
+"t": "한수원, 성주 소성리에 주민참여형 태양광발전소 건설한다",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206473_206004_1832.jpeg"
+},
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206456": {
+"cat": "solar",
+"d": "2026-12-23T10:31:04",
+"n": "에너지데일리",
+"t": "[초점] 지역 전력거래·재생에너지 계약시장 확대…에너지 전환, 투자·효율 함께 바꾼다",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206456_205993_2915.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376478": {
+"cat": "solar",
+"d": "2026-12-23T09:53:59",
+"n": "전기신문",
+"t": "동서발전, 울산 공영주차장에 태양광…공공시설에 전력 직공급",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376478_590839_5321_v150.jpg"
+},
 "https://www.electimes.com/news/articleView.html?idxno=376388": {
 "cat": "solar",
 "d": "2026-12-22T14:04:42",
@@ -243,6 +271,62 @@
 "n": "솔라투데이",
 "t": "KETI, 폐태양광 모듈 자원순환 기술 개발… 소재 99.8% 회수 성공",
 "img": "https://cdn.solartodaymag.com/news/photo/202612/21299_32540_1796361954.jpg"
+},
+"https://www.etnews.com/20261223000288": {
+"cat": "it",
+"d": "2026-12-23T16:30:00",
+"n": "전자신문",
+"t": "[뉴스줌인]삼성전자, 새해 영업이익 목표 580조 배경은...'메모리 장기 공급으로 안정적 수익'",
+"img": "https://img.etnews.com/news/article/2026/10/14/news-p.v1.20261014.91b2a5230ee242fa8ab65edbf9a9fc38_P1.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67296": {
+"cat": "it",
+"d": "2026-12-23T15:56:21",
+"n": "디일렉",
+"t": "태성, PCB 장비 주문 폭주…천안 신공장도 내년엔 '풀캐파'",
+"img": "https://cdn.thelec.kr/news/photo/202612/67296_52931_110.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67310": {
+"cat": "it",
+"d": "2026-12-23T14:29:32",
+"n": "디일렉",
+"t": "필옵틱스, 유리기판 사업 총괄에 류상길 사장 선임…각자대표 체제 전환",
+"img": "https://cdn.thelec.kr/news/photo/202612/67310_52938_1039.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67301": {
+"cat": "it",
+"d": "2026-12-23T14:29:00",
+"n": "디일렉",
+"t": "JWMT, 코스닥 상장예비심사청구…유리기판 양산 투자 본격화",
+"img": "https://cdn.thelec.kr/news/photo/202612/67301_52933_3643.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67286": {
+"cat": "it",
+"d": "2026-12-23T14:22:48",
+"n": "디일렉",
+"t": "파네시아, AMD와 CXL 메모리 확장 협력",
+"img": "https://cdn.thelec.kr/news/photo/202612/67286_52922_3536.png"
+},
+"https://www.etnews.com/20261223000328": {
+"cat": "it",
+"d": "2026-12-23T14:20:00",
+"n": "전자신문",
+"t": "정부, '모두의 AI 성장사다리' 접점 늘린다…스마트폰 바이브코딩도 지원",
+"img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.f766c7b8d65a44e9a7734b93b3e72491_P1.jpg"
+},
+"https://www.etnews.com/20261223000252": {
+"cat": "it",
+"d": "2026-12-23T12:42:35",
+"n": "전자신문",
+"t": "[제조 AX, 산업을 깨우다] 〈중〉 수만 장 도면을 AI로 분석…태양기계, 상용차 부품 제조 혁신",
+"img": "https://img.etnews.com/news/article/2026/12/23/news-p.v1.20261223.3a226f3f007d4fb998177edf8d3baead_P1.png"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67289": {
+"cat": "it",
+"d": "2026-12-23T10:40:19",
+"n": "디일렉",
+"t": "KT인베스트먼트, 800억원 펀드 결성…반도체·디스플레이 투자",
+"img": "https://cdn.thelec.kr/news/photo/202612/67289_52924_1638.jpg"
 },
 "https://www.electimes.com/news/articleView.html?idxno=376450": {
 "cat": "it",
