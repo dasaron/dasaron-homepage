@@ -1,4 +1,32 @@
 {
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206532": {
+"cat": "solar",
+"d": "2026-12-24T18:12:59",
+"n": "에너지데일리",
+"t": "“녹색에너지연구원, 재생에너지 발전수익으로 지역 인재 육성한다”",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206532_206058_1250.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376608": {
+"cat": "solar",
+"d": "2026-12-24T10:20:10",
+"n": "전기신문",
+"t": "남부발전, 고속도로 유휴부지에 11MW 태양광…19곳 준공",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376608_590944_1926_v150.jpg"
+},
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206500": {
+"cat": "solar",
+"d": "2026-12-24T09:29:02",
+"n": "에너지데일리",
+"t": "남부발전, 고속도로 유휴부지 19곳 태양광발전소 준공했다",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206500_206031_2854.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376587": {
+"cat": "solar",
+"d": "2026-12-23T21:51:57",
+"n": "전기신문",
+"t": "지투파워, 코레일 300억원 태양광 사업 우선협상대상자 선정",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376587_590926_5036_v150.jpg"
+},
 "https://www.electimes.com/news/articleView.html?idxno=376575": {
 "cat": "solar",
 "d": "2026-12-23T17:11:12",
@@ -278,6 +306,34 @@
 "n": "솔라투데이",
 "t": "KETI, 폐태양광 모듈 자원순환 기술 개발… 소재 99.8% 회수 성공",
 "img": "https://cdn.solartodaymag.com/news/photo/202612/21299_32540_1796361954.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67380": {
+"cat": "it",
+"d": "2026-12-24T13:42:52",
+"n": "디일렉",
+"t": "해치텍, 국내 메모리 업체에 eSSD용 온도센서 공급",
+"img": "https://cdn.thelec.kr/news/photo/202612/67380_52984_1716.png"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67378": {
+"cat": "it",
+"d": "2026-12-24T12:50:56",
+"n": "디일렉",
+"t": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
+"img": "https://cdn.thelec.kr/news/photo/202612/67378_52983_2358.jpg"
+},
+"https://www.etnews.com/20261224000033": {
+"cat": "it",
+"d": "2026-12-24T10:01:07",
+"n": "전자신문",
+"t": "테슬라, 獨 공작기계사 EMAG 자산 인수 승인…로봇 부품 내재화 속도",
+"img": "https://img.etnews.com/news/article/2026/12/24/news-p.v1.20261224.5ae57a8b8e7847ddbb87a4685d787d26_P1.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67346": {
+"cat": "it",
+"d": "2026-12-24T09:26:32",
+"n": "디일렉",
+"t": "구미에 5000억 반도체 파운드리 짓는다",
+"img": "https://cdn.thelec.kr/news/photo/202612/67346_52960_3558.png"
 },
 "https://www.etnews.com/20261220000088": {
 "cat": "it",
