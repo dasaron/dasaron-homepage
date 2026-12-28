@@ -1,4 +1,95 @@
 {
+"https://www.energy-news.co.kr/news/articleView.html?idxno=230949": {
+"cat": "solar",
+"d": "2026-12-28T20:45:48",
+"n": "에너지신문",
+"t": "소규모 재생에너지 묶어 자금조달...토큰증권 해법 될까",
+"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230949_107245_454_v150.jpg"
+},
+"https://www.energy-news.co.kr/news/articleView.html?idxno=230934": {
+"cat": "solar",
+"d": "2026-12-28T16:43:34",
+"n": "에너지신문",
+"t": "[2026 결산-신재생] 재생E 100GW 목표...빗장 풀린 태양광·풍력",
+"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230934_107231_3326_v150.jpg"
+},
+"https://www.energy-news.co.kr/news/articleView.html?idxno=230930": {
+"cat": "solar",
+"d": "2026-12-28T16:43:22",
+"n": "에너지신문",
+"t": "[2026 결산·보일러·기기] 공기열 재생에너지 인정…난방시장 전환점 맞았다",
+"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230930_107227_2413_v150.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21371": {
+"cat": "solar",
+"d": "2026-12-28T15:06:19",
+"n": "솔라투데이",
+"t": "스털링앤윌슨, 인도 600MW 태양광·550MWh ESS 연계사업 수주",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21371_32636_2914.png"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21366": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "전남광주시, 시민과 공공 유휴부지 태양광 발전수익 나눈다",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21366_32634_1798098635.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21364": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "모햇, 조합원과 함께 ‘2026 하반기 태양광발전소 투어’ 성료",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21364_32632_1797987665.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21361": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "햇빛이음학교 전국 확대… 2030년까지 국공립학교 4,459곳에 태양광 설치",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21361_32629_1797926707.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21360": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "한전KDN-데이터투에너지, 연구소기업 설립… 태양광용 마이크로인버터 국산화 추진",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21360_32628_1797924784.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21359": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "루모라, 지붕 태양광 연계 공장 에너지관리 서비스 ‘루모라뷰’ 출시",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21359_32627_1797906614.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21357": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "농식품부, 안성 송죽마을 영농형 태양광 준공… 농촌 소득 다변화 ‘첫발’",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21357_32625_1797902388.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21353": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "브이피피랩, 배전망 ESS 240MWh 구축… 태양광 68.4MW 조기 접속 지원",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21353_32621_1797816907.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21352": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "거창군, 태양광 구조물 생산거점 구축… 中 짜위 신에너지, 15억원 투자",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21352_32620_1797816320.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21350": {
+"cat": "solar",
+"d": "2026-12-28T10:02:44",
+"n": "솔라투데이",
+"t": "남동발전, 해남 400MW 태양광 금융약정… 국민성장펀드 1000억원 유치",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21350_32618_1797814344.jpg"
+},
 "https://www.energydaily.co.kr/news/articleView.html?idxno=206532": {
 "cat": "solar",
 "d": "2026-12-24T18:12:59",
@@ -306,6 +397,48 @@
 "n": "솔라투데이",
 "t": "KETI, 폐태양광 모듈 자원순환 기술 개발… 소재 99.8% 회수 성공",
 "img": "https://cdn.solartodaymag.com/news/photo/202612/21299_32540_1796361954.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67436": {
+"cat": "it",
+"d": "2026-12-28T17:22:02",
+"n": "디일렉",
+"t": "[기자수첩] 유리기판, \"옥석을 가려라\"",
+"img": "https://cdn.thelec.kr/news/photo/202612/67436_53042_204.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67464": {
+"cat": "it",
+"d": "2026-12-28T17:09:10",
+"n": "디일렉",
+"t": "한미반도체, 임직원 대상 암보험 지원",
+"img": "https://cdn.thelec.kr/news/photo/202612/67464_53035_626.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67466": {
+"cat": "it",
+"d": "2026-12-28T17:08:56",
+"n": "디일렉",
+"t": "태성, JWMT 시흥 유리기판 공장에 하이브리드 에칭기 공급",
+"img": "https://cdn.thelec.kr/news/photo/202612/67466_53037_1452.jpg"
+},
+"https://www.etnews.com/20261228000368": {
+"cat": "it",
+"d": "2026-12-28T15:43:52",
+"n": "전자신문",
+"t": "美 반도체 규제 예고에…코스피, 2% 하락 5100선 마감",
+"img": "https://img.etnews.com/news/article/2026/12/28/rcv.YNA.20261228.PYH2026122802910001300_P1.jpg"
+},
+"https://www.etnews.com/20261228000279": {
+"cat": "it",
+"d": "2026-12-28T14:16:05",
+"n": "전자신문",
+"t": "트럼프 “對中 반도체 수출통제법 서명 않겠다”…희토류 보복 우려했나",
+"img": "https://img.etnews.com/news/article/2026/12/28/news-p.v1.20261228.f183ea1f6e8348ee9c18d98bc1766fd3_P1.png"
+},
+"https://www.energy-news.co.kr/news/articleView.html?idxno=230906": {
+"cat": "it",
+"d": "2026-12-28T11:00:00",
+"n": "에너지신문",
+"t": "반도체·로봇 인재 키운다…특성화대학원 20곳 협력",
+"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230906_107188_3610_v150.jpg"
 },
 "https://www.thelec.kr/news/articleView.html?idxno=67414": {
 "cat": "it",
