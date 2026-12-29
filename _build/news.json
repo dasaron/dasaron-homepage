@@ -1,4 +1,81 @@
 {
+"https://www.energy-news.co.kr/news/articleView.html?idxno=231000": {
+"cat": "solar",
+"d": "2026-12-29T19:21:48",
+"n": "에너지신문",
+"t": "부산해상풍력, 초등학생 440여명에 재생에너지 특강",
+"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/231000_107293_1958_v150.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21380": {
+"cat": "solar",
+"d": "2026-12-29T16:52:41",
+"n": "솔라투데이",
+"t": "서전기전, 해남북일태양광발전소 수배전반 공급 수주",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21380_32655_1325.png"
+},
+"https://www.energy-news.co.kr/news/articleView.html?idxno=230980": {
+"cat": "solar",
+"d": "2026-12-29T15:27:24",
+"n": "에너지신문",
+"t": "재생에너지 100GW 달성 속도전…태양광보급추진단 신설",
+"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230980_107277_2522_v150.jpg"
+},
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206649": {
+"cat": "solar",
+"d": "2026-12-29T15:21:58",
+"n": "에너지데일리",
+"t": "[초점] 기후부, 전력·태양광·순환경제 조직 확대…산업 지원과 환경관리 함께 시험대",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206649_206215_2124.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21378": {
+"cat": "solar",
+"d": "2026-12-29T13:48:19",
+"n": "솔라투데이",
+"t": "서전기전, 제주 태양광단지 개폐소·변전소 138억원에 수주",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21378_32652_1643.png"
+},
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206632": {
+"cat": "solar",
+"d": "2026-12-29T12:58:33",
+"n": "에너지데일리",
+"t": "부산해상풍력발전, 재생에너지 전환 중요성 알려",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206632_206197_5827.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376728": {
+"cat": "solar",
+"d": "2026-12-29T12:46:38",
+"n": "전기신문",
+"t": "반도체 전력 공급부터 태양광 100GW까지…기후부 조직 대수술",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376728_591081_4525_v150.jpg"
+},
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206618": {
+"cat": "solar",
+"d": "2026-12-29T10:05:50",
+"n": "에너지데일리",
+"t": "“재생에너지 발전비용 객관적으로 평가한다”",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206618_206175_530.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376719": {
+"cat": "solar",
+"d": "2026-12-29T10:00:00",
+"n": "전기신문",
+"t": "재생에너지 6.8GW 조기 접속…2030년까지 변전소 113개 확충",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376719_591072_4155_v150.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376718": {
+"cat": "solar",
+"d": "2026-12-29T09:35:53",
+"n": "전기신문",
+"t": "REC 가중치, 계약시장서 우대가격으로…재생에너지 가격체계 손질",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376718_591071_3511_v150.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21373": {
+"cat": "solar",
+"d": "2026-12-29T08:52:10",
+"n": "솔라투데이",
+"t": "해줌, 발전소 통합 관리 플랫폼 ‘해줌V’ 고도화… 재생에너지 출력제어 실시간 확인",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21373_32637_1798439078.jpg"
+},
 "https://www.energy-news.co.kr/news/articleView.html?idxno=230949": {
 "cat": "solar",
 "d": "2026-12-28T20:45:48",
@@ -342,61 +419,33 @@
 "t": "李대통령, 지방정부에 유휴부지 태양광 확대 제안… “전력망 우선 연결”",
 "img": "https://cdn.solartodaymag.com/news/photo/202612/21320_32573_1796948588.jpg"
 },
-"https://www.solartodaymag.com/news/articleView.html?idxno=21316": {
-"cat": "solar",
-"d": "2026-12-11T11:07:43",
-"n": "솔라투데이",
-"t": "음성군, 태양광으로 발전소 주변마을 경제자립 이끈다",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21316_32566_1796878197.jpg"
+"https://www.thelec.kr/news/articleView.html?idxno=67565": {
+"cat": "it",
+"d": "2026-12-29T17:05:57",
+"n": "디일렉",
+"t": "SFA반도체, 834억원 투입해 생산능력 확대",
+"img": "https://cdn.thelec.kr/news/photo/202612/67565_53077_852.png"
 },
-"https://www.solartodaymag.com/news/articleView.html?idxno=21312": {
-"cat": "solar",
-"d": "2026-12-11T11:07:43",
-"n": "솔라투데이",
-"t": "제주서 ‘에너지 자립형 농업 모델’ 가동… 파파야 농가에 RE100 실증 설비 구축",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21312_32561_1796863571.jpg"
+"https://www.etnews.com/20261229000334": {
+"cat": "it",
+"d": "2026-12-29T16:29:00",
+"n": "전자신문",
+"t": "반도체 소부장 '아메리카 드림' 흔들…비용 부담에 수요 지연 '이중고'",
+"img": "https://img.etnews.com/news/article/2026/12/17/news-p.v1.20261217.b09c76c8b94e476faa43af33755f6317_P1.png"
 },
-"https://www.solartodaymag.com/news/articleView.html?idxno=21307": {
-"cat": "solar",
-"d": "2026-12-10T10:18:52",
-"n": "솔라투데이",
-"t": "부산시, ‘태양광발전 에너지나눔 ESG 사업’ 5차년도 준공식 개최",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21307_32553_1796801013.jpg"
+"https://www.thelec.kr/news/articleView.html?idxno=67456": {
+"cat": "it",
+"d": "2026-12-29T13:53:22",
+"n": "디일렉",
+"t": "배터리 장비 엠플러스, 반도체용 로봇 첫 공급",
+"img": "https://cdn.thelec.kr/news/photo/202612/67456_53028_464.png"
 },
-"https://www.solartodaymag.com/news/articleView.html?idxno=21306": {
-"cat": "solar",
-"d": "2026-12-10T10:18:52",
-"n": "솔라투데이",
-"t": "재생에너지 100GW 목표… 지방정부·지방공기업 역할 확대 논의",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21306_32552_1796780073.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21305": {
-"cat": "solar",
-"d": "2026-12-10T10:18:52",
-"n": "솔라투데이",
-"t": "RPS 마지막 태양광 입찰… 공고물량 상한 없이 장기계약 기회 확대",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21305_32550_1796778775.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21302": {
-"cat": "solar",
-"d": "2026-12-10T10:18:52",
-"n": "솔라투데이",
-"t": "리셋컴퍼니, ‘200만불 수출의 탑’ 수상… 태양광 폐패널 재활용 기술력 입증",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21302_32543_1796609538.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21301": {
-"cat": "solar",
-"d": "2026-12-10T10:18:52",
-"n": "솔라투데이",
-"t": "솔라온케어, AI 인재들과 재생에너지 발전량 예측 기술 고도화",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21301_32542_1796605389.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21299": {
-"cat": "solar",
-"d": "2026-12-10T10:18:52",
-"n": "솔라투데이",
-"t": "KETI, 폐태양광 모듈 자원순환 기술 개발… 소재 99.8% 회수 성공",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21299_32540_1796361954.jpg"
+"https://www.thelec.kr/news/articleView.html?idxno=67522": {
+"cat": "it",
+"d": "2026-12-29T13:10:03",
+"n": "디일렉",
+"t": "삼성전자, 자회사 세메스 두고 테크윙과 메모리 핸들러 공동개발",
+"img": "https://cdn.thelec.kr/news/photo/202612/67522_53057_2234.jpg"
 },
 "https://www.thelec.kr/news/articleView.html?idxno=67436": {
 "cat": "it",
