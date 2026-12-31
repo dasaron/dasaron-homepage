@@ -1,4 +1,88 @@
 {
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206662": {
+"cat": "solar",
+"d": "2027-01-01T00:19:00",
+"n": "에너지데일리",
+"t": "[2027년 신년사] 임완빈 한국신·재생에너지협회 상근부회장",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206662_206225_115.jpg"
+},
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206754": {
+"cat": "solar",
+"d": "2026-12-31T15:40:16",
+"n": "에너지데일리",
+"t": "어항 유휴공간에 재생에너지 설치 추진…주민참여·수익환원 지원",
+"img": "https://cdn.energydaily.co.kr/news/photo/202612/206754_206302_3942.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376861": {
+"cat": "solar",
+"d": "2026-12-31T11:27:35",
+"n": "전기신문",
+"t": "중부발전, 커뮤니티솔라 사업 선정…11개 선로에 ESS 구축",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376861_591253_2639_v150.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21390": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "에타솔라, 고속도로 태양광 19곳 준공… 11MW 직접PPA로 RE100 공급",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21390_32683_1798623493.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21389": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "기후부, 태양광 보급 전담조직 신설… 2030년 재생에너지 100GW 달성 지원",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21389_32682_1798600302.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21388": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "[스페셜리포트] 2027년 태양광 시장, 성장 기대 속 ‘계통접속·수익성’ 검증대",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21388_32676_1798596410.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21387": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "[2027 태양광 시장전망] 태양광 모듈, 공급과잉 우려… 구매 기준 1위 ‘출력·효율’",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21387_32673_1798594327.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21386": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "[2027 태양광 시장전망] 태양광 인버터, 가격 경쟁 심화… 성장 기대 1위 ‘하이브리드’",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21386_32670_1798593067.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21385": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "[2027 태양광 시장전망] 태양광 EPC, 착공의 관문 ‘계통접속’… 개발·수익설계 역량 부상",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21385_32668_1798592659.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21384": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "[2027 태양광 시장전망] 태양광 O&M, 리파워링 성장 기대… 서비스 표준화 요구",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21384_32666_1798592002.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21383": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "[2027 태양광 시장전망] 데이터센터로 넓어지는 ESS 수요… 태양광 연계는 투자 회수가 관건",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21383_32664_1798590797.jpg"
+},
+"https://www.solartodaymag.com/news/articleView.html?idxno=21382": {
+"cat": "solar",
+"d": "2026-12-31T09:17:57",
+"n": "솔라투데이",
+"t": "[PV·ESS리더스클럽 37] 원광에스앤티 이상헌 대표, “끝은 새로운 시작”… 태양광 재자원화의 새길 연다",
+"img": "https://cdn.solartodaymag.com/news/photo/202612/21382_32661_1798588834.jpg"
+},
 "https://www.electimes.com/news/articleView.html?idxno=376845": {
 "cat": "solar",
 "d": "2026-12-31T06:30:00",
@@ -335,89 +419,19 @@
 "t": "전력시장 가격입찰제·재생에너지 중앙자원화 방향 모색",
 "img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230806_107054_415_v150.jpg"
 },
-"https://www.energy-news.co.kr/news/articleView.html?idxno=230807": {
-"cat": "solar",
-"d": "2026-12-21T17:57:22",
-"n": "에너지신문",
-"t": "국내 최대 400MW 해남태양광, 5819억 금융조달 완료",
-"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230807_107055_5259_v150.jpg"
+"https://www.electimes.com/news/articleView.html?idxno=376674": {
+"cat": "it",
+"d": "2027-01-01T07:00:00",
+"n": "전기신문",
+"t": "(신년기획) 반도체가 연 수출 1조 달러…이제는 전력이 경제를 키운다",
+"img": "https://cdn.electimes.com/news/thumbnail/202612/376674_591019_368_v150.jpg"
 },
-"https://www.energy-news.co.kr/news/articleView.html?idxno=230797": {
-"cat": "solar",
-"d": "2026-12-21T14:53:41",
-"n": "에너지신문",
-"t": "산업교육연구소, 2027년 기업 재생에너지 조달 전략 세미나 개최",
-"img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230797_107044_5245_v150.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21349": {
-"cat": "solar",
-"d": "2026-12-21T10:27:12",
-"n": "솔라투데이",
-"t": "충남도, 간척 도유지 116MW 태양광 추진… 주민수익 공유",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21349_32615_1797582407.jpeg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21348": {
-"cat": "solar",
-"d": "2026-12-21T10:27:12",
-"n": "솔라투데이",
-"t": "현대차그룹, 새만금 태양광 200MW 추진… AI 데이터센터 RE100 지원",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21348_32613_1797579562.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21345": {
-"cat": "solar",
-"d": "2026-12-21T10:27:12",
-"n": "솔라투데이",
-"t": "모햇, 햇살그린협동조합 11월 공시… 상업운전 태양광 180MW 돌파",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21345_32611_1797557157.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21344": {
-"cat": "solar",
-"d": "2026-12-21T10:27:12",
-"n": "솔라투데이",
-"t": "전력수급기본계획 원전 공론화… 재생에너지 보급 실적, 원전 비중 재검토 기준으로",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21344_32610_1797497962.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21343": {
-"cat": "solar",
-"d": "2026-12-21T10:27:12",
-"n": "솔라투데이",
-"t": "김성환 장관, 순창 햇빛소득마을 방문… 태양광 계통연계 논의",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21343_32609_1797497490.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21342": {
-"cat": "solar",
-"d": "2026-12-21T10:27:12",
-"n": "솔라투데이",
-"t": "전력거래소, AI 전환 19개 과제… 2030년 재생에너지 100GW 대응",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21342_32608_1797468959.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21341": {
-"cat": "solar",
-"d": "2026-12-21T10:27:12",
-"n": "솔라투데이",
-"t": "인삼밭에서 전기까지 생산… 경북도, 인삼 맞춤형 영농형 태양광 개발",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21341_32606_1797467664.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21340": {
-"cat": "solar",
-"d": "2026-12-17T09:35:03",
-"n": "솔라투데이",
-"t": "물류터미널을 재생에너지발전소로… 동서발전-로젠, 태양광 사업 확대",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21340_32604_1797406803.jpeg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21338": {
-"cat": "solar",
-"d": "2026-12-17T09:35:03",
-"n": "솔라투데이",
-"t": "서부발전, EDF와 손잡고 오만 ‘GW급 태양광·ESS’ 사업 수주 도전",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21338_32602_1797403427.jpg"
-},
-"https://www.solartodaymag.com/news/articleView.html?idxno=21337": {
-"cat": "solar",
-"d": "2026-12-17T09:35:03",
-"n": "솔라투데이",
-"t": "영농형 태양광 설치 최장 23년 허용… 17일 시행",
-"img": "https://cdn.solartodaymag.com/news/photo/202612/21337_32599_1797399994.jpg"
+"https://www.energydaily.co.kr/news/articleView.html?idxno=206746": {
+"cat": "it",
+"d": "2026-12-31T13:30:33",
+"n": "에너지데일리",
+"t": "[초점] 반도체 가스시설 검사 합리화 추진…석유화학 사업재편에도 조건부 특례",
+"img": "https://www.energydaily.co.kr/image/logo/snslogotrans_20260513093212.png"
 },
 "https://www.energy-news.co.kr/news/articleView.html?idxno=231048": {
 "cat": "it",
