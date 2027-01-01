@@ -419,6 +419,48 @@
 "t": "전력시장 가격입찰제·재생에너지 중앙자원화 방향 모색",
 "img": "https://cdn.energy-news.co.kr/news/thumbnail/202612/230806_107054_415_v150.jpg"
 },
+"https://www.thelec.kr/news/articleView.html?idxno=67652": {
+"cat": "it",
+"d": "2027-01-01T16:26:49",
+"n": "디일렉",
+"t": "삼양홀딩스, 반도체 CMP 패드 업체 지투엔 434억원에 인수",
+"img": "https://cdn.thelec.kr/news/photo/202701/67652_53151_5153.jpg"
+},
+"https://www.thelec.kr/news/articleView.html?idxno=67651": {
+"cat": "it",
+"d": "2027-01-01T15:39:13",
+"n": "디일렉",
+"t": "최태원 SK 회장, 메모리 경쟁력 기반 AI 사업 확장 주문",
+"img": "https://cdn.thelec.kr/news/photo/202701/67651_53150_2916.jpg"
+},
+"https://www.electimes.com/news/articleView.html?idxno=376896": {
+"cat": "it",
+"d": "2027-01-01T14:30:08",
+"n": "전기신문",
+"t": "권남훈 산업연구원장 “올해 한국 경제 3.5% 성장…반도체 호황 확산해야”",
+"img": "https://cdn.electimes.com/news/thumbnail/202701/376896_591303_295_v150.jpg"
+},
+"https://www.etnews.com/20270101000055": {
+"cat": "it",
+"d": "2027-01-01T10:53:36",
+"n": "전자신문",
+"t": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+"img": "https://img.etnews.com/news/article/2027/01/01/news-p.v1.20270101.e0280c3f8ccb4d05b32c7147591a0d6f_P1.jpg"
+},
+"https://www.etnews.com/20270101000045": {
+"cat": "it",
+"d": "2027-01-01T09:54:18",
+"n": "전자신문",
+"t": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+"img": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.10821847415f4cd7be64720719c279a9_P1.jpg"
+},
+"https://www.etnews.com/20270101000041": {
+"cat": "it",
+"d": "2027-01-01T09:45:21",
+"n": "전자신문",
+"t": "AI도 반도체도 아니었다…1년간 4000% 폭등한 뜻밖의 투자처",
+"img": "https://img.etnews.com/news/article/2027/01/01/news-p.v1.20270101.9646f08d225044aab9b4869687745051_P1.jpg"
+},
 "https://www.electimes.com/news/articleView.html?idxno=376674": {
 "cat": "it",
 "d": "2027-01-01T07:00:00",
@@ -796,26 +838,5 @@
 "n": "전자신문",
 "t": "국산 AI반도체 탑재한 로봇, 화재현장·양계농가 누빈다",
 "img": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.25aa928496224c8fad1314f780a76d36_P1.png"
-},
-"https://www.electimes.com/news/articleView.html?idxno=376239": {
-"cat": "it",
-"d": "2026-12-22T09:22:18",
-"n": "전기신문",
-"t": "“말귀 알아듣고, 놓친 부품 다시 집고”…이주경 박사의 자율제조 AI",
-"img": "https://cdn.electimes.com/news/thumbnail/202612/376239_590584_517_v150.jpg"
-},
-"https://www.etnews.com/20261222000003": {
-"cat": "it",
-"d": "2026-12-22T07:23:48",
-"n": "전자신문",
-"t": "美 하원, '반도체 수출통제 패키지' 331대 0 만장일치 통과…트럼프 서명만 남아",
-"img": "https://img.etnews.com/news/article/2026/12/22/news-p.v1.20261222.8dcdb69da92e4d8bafe395606ef7f868_P1.png"
-},
-"https://www.thelec.kr/news/articleView.html?idxno=67158": {
-"cat": "it",
-"d": "2026-12-21T17:12:47",
-"n": "디일렉",
-"t": "최원 어보브반도체 대표, 9개월 만에 무보수 벗어났다",
-"img": "https://cdn.thelec.kr/news/photo/202612/67158_52853_5733.jpg"
 }
 }
